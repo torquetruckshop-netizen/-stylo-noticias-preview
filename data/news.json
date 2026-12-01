@@ -1,68 +1,14 @@
 {
-  "updated_at": "2026-11-30T08:35:55.884166+00:00",
+  "updated_at": "2026-12-01T02:24:02.749382+00:00",
   "items": [
     {
-      "id": "12d0ffc4d96c09",
-      "title": "El Municipio cerró las actividades por el 25N con una caminata en la costanera",
-      "summary": "El Municipio cerró las actividades por el 25N con una caminata en la costanera Radio de Camioneros",
+      "id": "c21570f3c08f31",
+      "title": "El Hospital Regional organiza testeos, vacunación y charlas por el Día Mundial de la Respuesta Integral al VIH",
+      "summary": "El Hospital Regional organiza testeos, vacunación y charlas por el Día Mundial de la Respuesta Integral al VIH Radio de Camioneros",
       "category": "Ruta, salud y seguridad",
       "source": "Radio de Camioneros",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUVUU0xzeXV5bjlyWWJtX1VhYjk2MUhLRndrWW1IRUJyTllwUXJqQlhCb3Q0UWdnU2xIQzBfZUJINnBBclZPalRCSEJPb3haNE4zcUNsSzRHWmJScGNxc24tTDR3WkswOVBENW10bWpVZG54YlBON3BUS1JhSnJzQ0QwZlhiTVlXdjRGNVhzMTdxNE40NXFtM3AtNGZtUTRpVER6UVU1QUNZLXdhT1ZsU0ZR?oc=5",
-      "published_at": "2026-11-29T20:43:46+00:00"
-    },
-    {
-      "id": "726ebfc8bf6f10",
-      "title": "Volkswagen Camiones y Buses inaugura una nueva sucursal de Pesados Central en La Plata.",
-      "summary": "Volkswagen Camiones y Buses inaugura una nueva sucursal de Pesados Central en La Plata. Webpicking",
-      "category": "Camiones y mercado",
-      "source": "Webpicking",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMi1LYmlZc0k3SXlyUzNLSjdTeG1rUGpDWHgtVGg5WXhIcnh1SFMwemlVLXViM0lKeWdySEd5bXE4elpnS19pTDJfdXQ1dk00M3FvZ0VHblE5NGJOY0gwR2xqT3lzZFI4OFBFZndsZUM5em9oSVVBZUpLcmZnUVNQc3Zobk9LOVV4SEdpS3dCLXlwRXF0b09PNFRlc3BvVnZVX01Qc1lCNS1femZ1SUdV?oc=5",
-      "published_at": "2026-11-28T17:07:14+00:00"
-    },
-    {
-      "id": "92c565c3aad109",
-      "title": "Vaca Muerta enfrenta un sobrecosto logístico de US$ 1.650 millones por el transporte de arena de fractura",
-      "summary": "Vaca Muerta enfrenta un sobrecosto logístico de US$ 1.650 millones por el transporte de arena de fractura InfoEnergía",
-      "category": "Logística y puertos",
-      "source": "InfoEnergía",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdUg4QngySjlFWUZDOE9aUFR5TzE1SGNQTUNZZDJHLWVpaE8zY2lkaGZMaGQ1YnYxZXJkUjJOeW9BcW9MSGRsMGJLS29acXIyUGFpRXM2dng0aHhHQ0pxc1dJbldqOUgweUJ2TlJONHZ6SlBUR0drbjZjdG55Y3F3SjNoOW5PNTQwSnRVWnJLa1JlYVd1azN3b1RzVU15Z1dqemt2YnNKQVBibFdXMjdPUHRIM05OajNGSVFLQkYydEEwVFVIS0pxUjFtTHdFQ2xtLVZkNXNaLVRhU1pOZ3FUbmF30gHaAUFVX3lxTE42ckFCamZFb3RjUjdWa0hrTFMwM0xfUThPZXQwMEhTUHJnMTFiWERBVF9oTE16RXlJRDE3RFBzMk9ydGVjNVNZMGp5Zk5BTEl4bVZLTTU3QlJUZ2FzYjdzZ2tLbjJTdW5pdHV4R0x3UFpXZDdYTDVGTDJIeUw0QVNaZXA1NzVhX1hnRjlid0FXVkZaTjctNUl5T1dXTkU1UzJZam1EbUo0RFM1U0hBLTUtZWo0RXYxVHFWSWFGSjlnTEdKMFVrV29IR0puZHpWRVVYVERVVjVyOXFR?oc=5",
-      "published_at": "2026-11-27T09:58:22+00:00"
-    },
-    {
-      "id": "7a41bbdc3567b0",
-      "title": "Volvo Trucks Argentina: balance del año, segmentos clave y las próximas novedades en tecnología y productos",
-      "summary": "Volvo Trucks Argentina: balance del año, segmentos clave y las próximas novedades en tecnología y productos 16 Valvulas",
-      "category": "Técnica y equipos",
-      "source": "16 Valvulas",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcm5FX0RzQ0s0MUp1SnZPQ2JlVkE5MEpZR1NVS3I3Ykx5ZmFUREdEdXJSb3FtMzkteF9hU01SRTJTQl9EU0ZyZE5oSktJOWFKckdIWFFIQUNpMGJVUlZHUFZnN2JZS0ZlbE9mTHJLbm1vaXJYa2FUdkR6TzN2NFBwcV9nSmltTFo4WkhUdWN3ZHB5SDFDQjZVbmdwRlYxOEtOY1kzRzJlSERSdGpLczNSVThEUlFSRTlXbF9JOVVZZzR4UkdxazNMdlZTZU5UYjlicUE?oc=5",
-      "published_at": "2026-11-29T18:04:19+00:00"
-    },
-    {
-      "id": "2bee4f3dcacbc6",
-      "title": "Zarcam se suma a Rumbo Eficiente para impulsar un transporte más eficiente y sostenible",
-      "summary": "Zarcam se suma a Rumbo Eficiente para impulsar un transporte más eficiente y sostenible Webpicking",
-      "category": "Economía y costos",
-      "source": "Webpicking",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHE2OXBMaDVGQ09fOHhNR3JneWgtUWdqOTN4M2hvOVotRk4yMDNZclRCOWsxS1hmZTZURFJBTUxrRzllZnVzbktxYWtiSFVxbnBaSnlCMTZGSU83NHVGTmhlbHNkak1TdkNJYm8xT3dfMXllVjJic1ZjWUxqdTJBVkVnRXNkbjNjMzBFZ2toeThJSUY2Ml92TjZoaEhCUHR1UjM4UnVuQWJkbnpqNkZjUg?oc=5",
-      "published_at": "2026-11-28T17:38:07+00:00"
-    },
-    {
-      "id": "f523071c30432c",
-      "title": "Bolivia — Micros en la calle y carga en duda: Santa Cruz ante el paro del transporte",
-      "summary": "Bolivia — Micros en la calle y carga en duda: Santa Cruz ante el paro del transporte Prensa Mercosur",
-      "category": "Región",
-      "source": "Prensa Mercosur",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEhUbFRpZ3dBaXk0M0IwZ3ZkX1BJMEpfaGZqT25PV1BNOUIwc0tKUzlESEhkU1lhZng3dmJndEMzR0NPekJ3b2N2ZlR6THZaY2kyLXd6NlhLSzR2TlFHZVhIUXFUYVBKa01MNGJuNEt4S0h3MVJsMFk4NHFST2NLclJjZWJuZU1CTGg5QXRTbS1xWlJNVXQwa2tPRW5EQ3hvTWhnTksyUllZdVFMZTZVdC1iUndrdUpXWmQ4WA?oc=5",
-      "published_at": "2026-11-29T13:17:16+00:00"
-    },
-    {
-      "id": "f49adfa690a8de",
-      "title": "Volcó un camión chileno sobre la ruta 40 a la altura de Leleque",
-      "summary": "Volcó un camión chileno sobre la ruta 40 a la altura de Leleque Diario Crónica",
-      "category": "Ruta, salud y seguridad",
-      "source": "Diario Crónica",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWh1Q3dsX3hTdHd4VFBsZk5Lb0RKd2dPUHZFRk4xRVlhSTFZZ0wxVEZsYjJXb29ERk5pS0M5M284NHJGQ21wM1hWNTF6LU0wTnQ1T2ZINGdXdnY5UkZReVBRVy1pczI1RnhSMVJZS0s2dG1sWUdvTjVsVjZTQ21YV01FaXl2LWREM1U5djNySzI0a29ULXRPSGZzWHNVaDd6a0lWTmdmY0ZTY2VGcTc2NkZjMkVNZ1BwVWdFTVJZZS3SAcYBQVVfeXFMT19LS1ZQWWJfZDNuZk0zTW1kaDhGdjdfcVdFWDlmc3RVR1NmYng5TlZteDlIdVc4aWNEcXlMTVN3enh2UjZGenhacFFaWFNZRjJQSUdKWXhlcGNoN2g3YWtzMHNjTWFKamtBMGJUSTBvWnVFYzg3UE1JcFhRa0hSbjAya3J3RF9oRmM2U3NpZzJRYUFjVVh6MnNYOWhORVF0VXpERW4zX09BQVhvSHR2R2NydmdlZ29EVzFlbHZRX2hUNDl3YkNB?oc=5",
-      "published_at": "2026-11-29T20:30:58+00:00"
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdkFXZFc2a3dqRW53VUs4MDE4UlZKUldSWGE1czJobzNtaXg5MGNmVEpPU05jRFZtNjJ2YVN3dzB3bV83a0QtSkhlbWgwbmFKdUplMVppWnMxNm15M2NXbEVyUzdJQ2FFQ1lOYnFMVXFXRzRzWXlfRUQwOEdoa3FHZTYtMTBNX2ZIZ2JSQWc4WThfWkIzbVVIcUtLYi1xZEpBMjA0Uk5ZQVdxYmdyb1lZTDl4X09CRTRvYkUtQ3QwQ2RsMlN5Z0R2MC03cUZ4Z3YxQVoxOE1lRDUxQ3c?oc=5",
+      "published_at": "2026-11-30T14:06:59+00:00"
     },
     {
       "id": "aa0412ee9abe91",
@@ -74,49 +20,49 @@
       "published_at": "2026-11-26T01:32:54+00:00"
     },
     {
-      "id": "1754c660d331f7",
-      "title": "Transporte sostenible: el desafío de integrar los modos y mejorar la competitividad argentina",
-      "summary": "Transporte sostenible: el desafío de integrar los modos y mejorar la competitividad argentina Comex Online",
+      "id": "d6849c33e771a0",
+      "title": "Chile quiere ser la puerta al Pacífico del creciente negocio de Vaca Muerta",
+      "summary": "Chile quiere ser la puerta al Pacífico del creciente negocio de Vaca Muerta AgroLatam",
       "category": "Logística y puertos",
-      "source": "Comex Online",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdUo1cXlyUGs1WWZlSW10OXllUnZ3TjlCSjBJVFY2bE9wQ2VOaTN4SGNndVh6MkJGaTdQc1BXUzdvN0h2SGpEbWgtQmNydU5xdlFRXzZfdGNWaDBNajQ3R3Nwel96d2NBX3VvcFpHd0NDaTZZQTVUUExfXzJxenFvMm5ZVW82N1BNR0tQd2w1cElpTmJhdkVZb1BQQmZKNXkxTGFaVWJaRFFsUVNmSXZMZ3JlcFZzQ1FiOFF2SUhhcHJyTmRxQUNoSmpPZnBDUk1nbWczVTJ6YllZQVk?oc=5",
-      "published_at": "2026-11-26T14:30:35+00:00"
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODlEbWZPazFKTDBEMnUwSGhvMUNudFFSNFRCVXpRYzZJTE9sbXZlMUV5d3NRamhpajZnQnV3Nnd2aHpjOHVhRTlDU0lZV0ZzaFg2ZVlHdlRoSnB2ZlE3SnlYX1lGd0ZfdkxoX2wwdU1xWE9zOGl6NEZkSUZBd2RtRFlyb2xpb09OdjQtWXlOQjM0SWRXUWc?oc=5",
+      "published_at": "2026-11-30T10:57:27+00:00"
     },
     {
-      "id": "3ad88a39a01c67",
-      "title": "Camiones Shacman en Vaca Muerta: amplían la oferta con entrega inmediata y financiación propia",
-      "summary": "Camiones Shacman en Vaca Muerta: amplían la oferta con entrega inmediata y financiación propia Diario Río Negro",
+      "id": "2dd75f25ec03ca",
+      "title": "Argentina recibió 13,8 % más turistas extranjeros en octubre",
+      "summary": "Argentina recibió 13,8 % más turistas extranjeros en octubre El Enviador",
       "category": "Técnica y equipos",
-      "source": "Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTGxTX1R2QW1BeVk4aXFJb2pQNEFuME1FTHV2Ul91YXJlWm1CM3Q5bVJQWFlpa1g0VzRmRHNUWk02MUZUR3phQzdVbkJpd0VPaE11emp1WnBXbjlUakVraUlIX3FsQXdzNDlaYVdIQWhnZXF5ZWpKM3o5cGVSbzU1YTdwaWo5SDNjRGc4WmJ5Vm11OXNvY2hoc3F4OXUyLXhNcTRHV1VsLVIwMWQ5RGtZaXBvb3V6Q0Rmd1FhUG1OSDJRay1Od0gyclVIbXZWbkhSNUJrcG9hMUVmbjVvaXVMRDBGb9IB6wFBVV95cUxPQVVzbHlUdDl1WnFlTkhmbDdoV0ZIYVhtQzVwT3NSd0x2TUIxeWJSVC0xUmlMR0NBN1JOMmx6eEFMal8td0syeF9ibkZHZFplcU5ON3B3SjNKRnJzZVdLNlVESUlhT180NmpUQmFkRjE3QUtOb25seUw3ZFBtR2F2V1hCdmU3YjI1emY3UjhnR0VfekRfQTFjWDFrUU9mNGxBZ3lnRllFdElNM0VVOUw2MkF0QUJiUlF3RTdwZmpSd09weEs2SmlPWnJZQ0N4bHpXZHdGM25rTHUzV2JaOUtCbWVHTDg5Y1F3cENJ?oc=5",
-      "published_at": "2026-11-29T14:19:18+00:00"
+      "source": "El Enviador",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHA4dGtnSWNVdnRVTlZuOGhPc1VNRzI0Ry1rYWlKajVZclo3WS01dzZILWJxdjZOR2VJVVZyTGRmd1FUd1hNejAxcldtZ3kxUjdlaUxmYnNlWjJiZGFody1YelQyZnYtYlFNSmtNbm1CU2ljWnk5WDlDQUUxdzRYUkUxVngxZnBzd2lFMlpB?oc=5",
+      "published_at": "2026-11-30T17:27:40+00:00"
     },
     {
-      "id": "5ba36390be0b2b",
-      "title": "Rutas en mal estado: más de 4.600 kilómetros deteriorados encarecen el transporte en Argentina",
-      "summary": "Rutas en mal estado: más de 4.600 kilómetros deteriorados encarecen el transporte en Argentina Diario Neuquino",
+      "id": "2bee4f3dcacbc6",
+      "title": "Zarcam se suma a Rumbo Eficiente para impulsar un transporte más eficiente y sostenible",
+      "summary": "Zarcam se suma a Rumbo Eficiente para impulsar un transporte más eficiente y sostenible Webpicking",
       "category": "Economía y costos",
-      "source": "Diario Neuquino",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd21KaFRZcU5VVkE1M2RmVmNzWjhQWjFGUHRQQm1zemRzbWNqQ3A0bXVPWGM4V2hRN3RjaVZrSTJFNDkyMGNmVUFjNjk0bnBXY0NsYjU3NW1iX2ZiaVdiZFdJRk1rbGFrUTRXcW1uYjZobVRhUWlmMUVUSFZVa3Nub2R0eHNYOGxWOXNsT0xRUXpwbmpFR05pTDA0T1duQTd4dGRPQnpoN3BzQThyQTl4dGh4akhkY21LVlkxcnFCdlRIZw?oc=5",
-      "published_at": "2026-11-22T16:04:51+00:00"
+      "source": "Webpicking",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHE2OXBMaDVGQ09fOHhNR3JneWgtUWdqOTN4M2hvOVotRk4yMDNZclRCOWsxS1hmZTZURFJBTUxrRzllZnVzbktxYWtiSFVxbnBaSnlCMTZGSU83NHVGTmhlbHNkak1TdkNJYm8xT3dfMXllVjJic1ZjWUxqdTJBVkVnRXNkbjNjMzBFZ2toeThJSUY2Ml92TjZoaEhCUHR1UjM4UnVuQWJkbnpqNkZjUg?oc=5",
+      "published_at": "2026-11-28T17:38:07+00:00"
     },
     {
-      "id": "2937168d4bb88a",
-      "title": "Hacia una logística integrada",
-      "summary": "Hacia una logística integrada El Diario - Bolivia",
+      "id": "cc175680070a24",
+      "title": "Alemania busca ampliar acuerdos comerciales con Mercosur, Chile y México",
+      "summary": "Alemania busca ampliar acuerdos comerciales con Mercosur, Chile y México Data Portuaria",
       "category": "Región",
-      "source": "El Diario - Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85Y1ZaZTZ2Mmg5WEtxQ21oU3RnUW10RGpVQnZZZHF5aG9DYjFQU2lTZnlncVVQYnlZUzVqM1ZfNzF4b0JtQzJQMzk2cjRDcVdFd1ZUYzUybmhlWkU1dzNUNUp5ZEkyMWg2dWx3d2pFZTA5TFBXclJSYUdXVC0tQQ?oc=5",
-      "published_at": "2026-11-29T11:18:10+00:00"
+      "source": "Data Portuaria",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUnEyOVJsM1pUNERxd00zT2tHdkxmcWpRUVZNajlVN2g2dXRja0Q4YTZqOFdRRTdWZ1NiSE5uZTFweU5rVE0tUTdFUTJSbWtPdVVmeDB1cy1vRHdEWjNPS1ExbU5RdjVDaFh1bnJTODM0c2JieUpGdDF1dmFhd09WRFVJQk45Um9yb2o3TTFMODZsSWNDZGhwV19EQUZJN0MtcmgwWkJXR3Q3X1BwOHNzb2pDNTd6d0VIMENIOFhpcVBoUlVHTWR5QlJ5Qnd6VXNRWkdFT093?oc=5",
+      "published_at": "2026-11-30T21:35:16+00:00"
     },
     {
-      "id": "1f81eacc9aeca7",
-      "title": "Accidente en avenida Circunvalación: un camión chocó a la altura de la Casa Bomba N° 6",
-      "summary": "Accidente en avenida Circunvalación: un camión chocó a la altura de la Casa Bomba N° 6 Sol Play 91.5",
+      "id": "c14e5829a4bfe6",
+      "title": "Camionero impactado en el choque fatal: \"Pensé que se me habían salido las ruedas de atrás\"",
+      "summary": "Camionero impactado en el choque fatal: \"Pensé que se me habían salido las ruedas de atrás\" Cadena 3 Argentina",
       "category": "Ruta, salud y seguridad",
-      "source": "Sol Play 91.5",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGgyWFFRem9Jck1ZOHRUOG9OLU5qZ2hzWkpydFlGVUNKdWpiaUNBWEpYTVVqU05MQUZGWmk1WUN0NWlaaEJpZFFXLTllcElnSkVpZDVRaURSUS1OUkdJTlhMTG9KZllQelJPYnpsektPc1FRVUNsbTVVZ3FwZXlYQ3V6SEVWdVBJVmNYZWtUNHdhUnJRWjRDSjlHQXRMZmlUU3FSazlxdENQT3hiZHlpcQ?oc=5",
-      "published_at": "2026-11-27T21:54:10+00:00"
+      "source": "Cadena 3 Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTERJLUM0WmNwX2E5MUlfOVcyb3owOFI1cHN3M1BzQlpEcjBGWGhyYjBzckZDcE55UTJ0eEh5OUxhdloydGdRWlJWUUlmYW5BenRib0hIaUROdHRXMFVJMEdENmotT3E4OTlvby1zS0Z0MUFrSVBLNGgwb0xfVExoRW5LbGUzVG1HTG9vSkJ1TmY5VmtyNmQxcW5jeEN2WWtuUGhDMVhjaU1pbGFrcU9PUGxzeU53Z0hFekNVS0liNE5UWnhHaElNeXRSWWE1Vk10Z1BGVjY5VUtyUdIB3wFBVV95cUxPQllNZ2ozbGZYYU56UzZlN0JzQzNlUzFncWh2S0E3dTVhNktlaHB6WjRoTmxqQWhRUTFWUzZRUkpSbndTeW40MXROYlFEdm5aWmpWYlc5UmdiNGNQc0xzVlVZNEJuT0NPM04zUEhET0pJaThkUEpIR1lXNWNmWTJvQktvZno5VWFNclhacW9CMzZTQ0NQRjRRd2NsSURuVFZORE9pZ0I3Q3c1NGFtTF9wZU9TN19ZV1RHdUJQTzJpWlFIdTFtNlF1WVVTVnllekV5UHBxS0xIR1MyZDFQSUhZ?oc=5",
+      "published_at": "2026-11-30T13:42:35+00:00"
     },
     {
       "id": "b916d607fef2aa",
@@ -128,22 +74,76 @@
       "published_at": "2026-11-25T10:48:31+00:00"
     },
     {
-      "id": "849b6351030cd2",
-      "title": "La logística de la arena para Vaca Muerta podría reducir costos con un corredor fluvial y marítimo",
-      "summary": "La logística de la arena para Vaca Muerta podría reducir costos con un corredor fluvial y marítimo NoticiasNQN",
+      "id": "92c565c3aad109",
+      "title": "Vaca Muerta enfrenta un sobrecosto logístico de US$ 1.650 millones por el transporte de arena de fractura",
+      "summary": "Vaca Muerta enfrenta un sobrecosto logístico de US$ 1.650 millones por el transporte de arena de fractura InfoEnergía",
       "category": "Logística y puertos",
-      "source": "NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVnlGajJjNEV3VXBJLXVrTGFKYlVJMHRLYS0wVzJHaUppbm5hbkxpaU44ZDdFZTVmSW9YOEhsNGxzd3dVVWtjZlpnS2xPbHZiWWZzSjUyUGpLeXRRdHRZNERtY2F0ZV9VOXZtSXlsV1d5VkdzeE1udldHZ05YNjRoMGZSQ2lNVmdubS1DTHJuVnJHWVBKN2NnaHZaYkFTVjVXVThKbFhnanVENFZUaW5zRml1dXBOdlhxMmNzTUhYb3dZczF4VVIxeGhuRnFacVdSWTJSd2Y5YWdtZER6RVFWZWVFS2tFMndXb05vZtIB8gFBVV95cUxPMDVZSkVGbUxtUWtBd1BFTHB3MGVXbU45ZWRJZkZDQkJwVndFbUpRS0IyMEdzRlZDMWlTWlpzLTE4YmVNZVFaYTEwbnVocV9jUUpfRUlTUVVqbE95UFJVbFA1engtWXU0bDl5b0JlQnZSX3REb1ppaTA0cUM4UGFqSlYyeGppcGJndVZTeFBSdEtmNFVyTlo4cmlWSG5zTnQ0dExtQ1dZVFdHWUN3RzZJOEpCTl9Vc1Z3R0lKOVZtSk5RYXo3VUhGWlY2TXNacEZYVldxeHIwQTlqakN2WXFFejlWMDlyZFNHdU5ENnRlSDV5UQ?oc=5",
-      "published_at": "2026-11-25T10:39:56+00:00"
+      "source": "InfoEnergía",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdUg4QngySjlFWUZDOE9aUFR5TzE1SGNQTUNZZDJHLWVpaE8zY2lkaGZMaGQ1YnYxZXJkUjJOeW9BcW9MSGRsMGJLS29acXIyUGFpRXM2dng0aHhHQ0pxc1dJbldqOUgweUJ2TlJONHZ6SlBUR0drbjZjdG55Y3F3SjNoOW5PNTQwSnRVWnJLa1JlYVd1azN3b1RzVU15Z1dqemt2YnNKQVBibFdXMjdPUHRIM05OajNGSVFLQkYydEEwVFVIS0pxUjFtTHdFQ2xtLVZkNXNaLVRhU1pOZ3FUbmF30gHaAUFVX3lxTE42ckFCamZFb3RjUjdWa0hrTFMwM0xfUThPZXQwMEhTUHJnMTFiWERBVF9oTE16RXlJRDE3RFBzMk9ydGVjNVNZMGp5Zk5BTEl4bVZLTTU3QlJUZ2FzYjdzZ2tLbjJTdW5pdHV4R0x3UFpXZDdYTDVGTDJIeUw0QVNaZXA1NzVhX1hnRjlid0FXVkZaTjctNUl5T1dXTkU1UzJZam1EbUo0RFM1U0hBLTUtZWo0RXYxVHFWSWFGSjlnTEdKMFVrV29IR0puZHpWRVVYVERVVjVyOXFR?oc=5",
+      "published_at": "2026-11-27T09:58:22+00:00"
     },
     {
-      "id": "de4cdcbe20e965",
-      "title": "El mal estado de las rutas genera sobrecostos de hasta el 8% en el transporte de cargas",
-      "summary": "El mal estado de las rutas genera sobrecostos de hasta el 8% en el transporte de cargas Diario Textual",
+      "id": "bb96e034c9ca8e",
+      "title": "Volkswagen Camiones y Buses amplía su red en Argentina con una nueva sucursal de Pesados Central en La Plata",
+      "summary": "Volkswagen Camiones y Buses amplía su red en Argentina con una nueva sucursal de Pesados Central en La Plata SuperTruck.com.ar",
       "category": "Técnica y equipos",
-      "source": "Diario Textual",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTklaa2tRejduR011TnhsVExadDdFdk1abzk0UVFadExfd2dxZ1U5Zk8yRkVGWXNONXI2anBSNU5EY0lkd25OQ3BwTEVZSUNlRk01SUFuVEctdVhnOUhuaDZkRS1sV1YyQ3RhcHU0dWx0ZkFZLTk2LWV0ek84eXpja0VWaEM3N0hnSXZvT0FWaEo2UXJNbEVTSlpxRUd6dlNLRHJZWXI0RGFybWl6SFpTYUQxQm5falNvQnd2TmRfZ0hwSnlLT21rZWQzNGhtU0VwdUt4ZVVYZTc?oc=5",
-      "published_at": "2026-11-29T13:11:18+00:00"
+      "source": "SuperTruck.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc2dWSzlKb3N6T3RLNVRjYjVEOTFXUlZqVEVKOWJ0SXR2UXZ1YUNXRDlSN1lSNFRVUGhTWU0zaWZqb1pyMTBjTy1zSGUyc2xJdUpHQUZfTDlrNDFRY1Fuai1zQkNQQ0RjcEhsZURKV1hXemt4WmpwR0ZiTFhjc2Y2XzJEMnUtS3k5SzVheC0zSWZqQQ?oc=5",
+      "published_at": "2026-11-30T16:52:55+00:00"
+    },
+    {
+      "id": "5ba36390be0b2b",
+      "title": "Rutas en mal estado: más de 4.600 kilómetros deteriorados encarecen el transporte en Argentina",
+      "summary": "Rutas en mal estado: más de 4.600 kilómetros deteriorados encarecen el transporte en Argentina Diario Neuquino",
+      "category": "Economía y costos",
+      "source": "Diario Neuquino",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd21KaFRZcU5VVkE1M2RmVmNzWjhQWjFGUHRQQm1zemRzbWNqQ3A0bXVPWGM4V2hRN3RjaVZrSTJFNDkyMGNmVUFjNjk0bnBXY0NsYjU3NW1iX2ZiaVdiZFdJRk1rbGFrUTRXcW1uYjZobVRhUWlmMUVUSFZVa3Nub2R0eHNYOGxWOXNsT0xRUXpwbmpFR05pTDA0T1duQTd4dGRPQnpoN3BzQThyQTl4dGh4akhkY21LVlkxcnFCdlRIZw?oc=5",
+      "published_at": "2026-11-22T16:04:51+00:00"
+    },
+    {
+      "id": "dd87c199d1bc46",
+      "title": "Moisés Gómez con jonrón con dos corredores en base definió barrida de Bravos sobre Magallanes",
+      "summary": "Moisés Gómez con jonrón con dos corredores en base definió barrida de Bravos sobre Magallanes Prensa Mercosur",
+      "category": "Región",
+      "source": "Prensa Mercosur",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeGhscFJFZDhzbGFjX2xxSXhWb3prcUs3XzYwQ1BvOXJ4QUNGV1gxSFZWUm5NTjF1djlfbFZ1ZGRvSGIyb3QxWFU0MXpaRnk2Y3MyaWMzdzVmMXp3X3lXbVV0YkJCTnRqcVpUSFExRkZWajJEc2VvTHVuSlYwU3FKQ3BfdGpFTWpYYWlQLXprTFh3YjgtdnloN3F6YmZPOTZYUkFRM1hfREgtWDQzZGdzSjJTOFFadXhyNU03ZEltdTNlWFZhMk9fRjZGV3U?oc=5",
+      "published_at": "2026-11-30T13:24:56+00:00"
+    },
+    {
+      "id": "3312a697b9b68e",
+      "title": "Argentina volvió a su lugar: le ganó a Canadá y está en el Mundial",
+      "summary": "Argentina volvió a su lugar: le ganó a Canadá y está en el Mundial pickandroll.com.ar",
+      "category": "Ruta, salud y seguridad",
+      "source": "pickandroll.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDhCRWJDRTBzTHV0cHJyLTBtOHJiY3RrX2czcEJNS1VYUzJCS2RUc2dHZ29EN2VxcmI1TVhVekJDMWhyZUdrczVVTEZjOWRqeVJxVDBvOXJjYlpyRWRNVHI0bG5YUmUtZFBzdjJGeWQ4N2lyY01QLWlJSVR6SU1XNVljQUZ0UkdxY2t1UGx1cUFlRUhjS3JhTQ?oc=5",
+      "published_at": "2026-11-30T00:27:44+00:00"
+    },
+    {
+      "id": "ade5e90876236e",
+      "title": "El trigo encabezó las descargas en puertos con 9.152 camiones",
+      "summary": "El trigo encabezó las descargas en puertos con 9.152 camiones Data Portuaria",
+      "category": "Camiones y mercado",
+      "source": "Data Portuaria",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUhqU2JEa3BxYm5nYUNrV1RUbmtjNlE5b2h5RU1hWlVUeF9GVFVCZ3dZenUwUzRJWmpzTGdsbVFkcnlMVzIyNzB5LXlxVEw1SFpmUUdPNUxpcTRTSlZjX0JleFpUV0lvaXc3enBrVjV1S3I4S0pZODZab0lNUzNKMmdBVTVOVlBJdl93X2VoN19Kb3kzWFdZdUZrcDZ4N05WQktNVlY5UjdnbHpUOHo0?oc=5",
+      "published_at": "2026-11-23T22:20:34+00:00"
+    },
+    {
+      "id": "1754c660d331f7",
+      "title": "Transporte sostenible: el desafío de integrar los modos y mejorar la competitividad argentina",
+      "summary": "Transporte sostenible: el desafío de integrar los modos y mejorar la competitividad argentina Comex Online",
+      "category": "Logística y puertos",
+      "source": "Comex Online",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdUo1cXlyUGs1WWZlSW10OXllUnZ3TjlCSjBJVFY2bE9wQ2VOaTN4SGNndVh6MkJGaTdQc1BXUzdvN0h2SGpEbWgtQmNydU5xdlFRXzZfdGNWaDBNajQ3R3Nwel96d2NBX3VvcFpHd0NDaTZZQTVUUExfXzJxenFvMm5ZVW82N1BNR0tQd2w1cElpTmJhdkVZb1BQQmZKNXkxTGFaVWJaRFFsUVNmSXZMZ3JlcFZzQ1FiOFF2SUhhcHJyTmRxQUNoSmpPZnBDUk1nbWczVTJ6YllZQVk?oc=5",
+      "published_at": "2026-11-26T14:30:35+00:00"
+    },
+    {
+      "id": "42c0c56d809474",
+      "title": "Crece la tensión en Fate: el SUTNA denuncia una “provocación” tras el ingreso de camiones escoltados a la planta de San Fernando",
+      "summary": "Crece la tensión en Fate: el SUTNA denuncia una “provocación” tras el ingreso de camiones escoltados a la planta de San Fernando DeGremiales.com",
+      "category": "Técnica y equipos",
+      "source": "DeGremiales.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVk1WTHNYZVcxcjJCUzQyb01WVW9FS0NCT2tTOU9CSEQ0dENBM3c5YWpOS2lYVjNfZm54MXlOdWlhaUY5WFQzSzJkaFNSRHd4LTRZYzNwYjVJUDMzNHhibTFuRVRHeW9ZenFWMk04SFBnamp4bWtTLUNwbG1renBkaGpycVNjQl94MGQ2NFVneWNXMnEwdVJicGo1aHFlQWRHbHN6NDBjQXo5Nmh0dkVEQTVtaVFwMmVveF9PNkVjcWxCa19feUVmOGQ2dlpHTG00WXFwbGh4UEdUWjdnUUZ6R1VORXN6OU9Pa0JER1QzRQ?oc=5",
+      "published_at": "2026-11-30T07:12:56+00:00"
     },
     {
       "id": "7105675ebebf60",
@@ -155,22 +155,22 @@
       "published_at": "2026-11-22T04:30:00+00:00"
     },
     {
-      "id": "e8cc07e1a4ef5c",
-      "title": "Perú — Ecuador restringe el ingreso de extranjeros por sus fronteras terrestres hasta el 1 de diciembre por las elecciones seccionales",
-      "summary": "Perú — Ecuador restringe el ingreso de extranjeros por sus fronteras terrestres hasta el 1 de diciembre por las elecciones seccionales Prensa Mercosur",
+      "id": "a69385bc427347",
+      "title": "El sueño de Mujica no se cumplió.",
+      "summary": "El sueño de Mujica no se cumplió. Prensa Mercosur",
       "category": "Región",
       "source": "Prensa Mercosur",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdkVJa3VvMDFiZXJBUnd5ZHhMRzhGakpiYktHeXp5ODNjM2xzUlFpTTcyM2RxQVVVQzg3eGZuMWhqVUNhenZ2TnpfbU1wMTRUckJLQ0FCVXFTdlEtT0lyMnBKOTFNeTdGTmI5b0dkUWE2UExQQWFrMDVPRDBGa0pEdWNJS0FCZlcwTmtVUXhqc1o0SXg1OG5UWS02SU9ybk90U2R3VldPVGFTY2dFUklSX0FnSlZLZ1pEMGtNb29Wa2s0eHBTb21BOUhVOGZZeWhYekd2eFRZdHRhR2hsTXYyTTZoRHRNcXFXbjZURFBfN2g2T3V1alRzaTktSjA2OHNt?oc=5",
-      "published_at": "2026-11-29T10:42:05+00:00"
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oMy1UQWozckpJRUU5aEtHZDhaWTlWWk0wM1JVcUxrc2RTTEozNFFjWDdZNnNISC1FRHJ4U3FnQ0pQN3B3bHpHWElLbVoyaFU4RHc4OWlfckpLOEg2SFYwbl9TUUtwQmlBVHFzMXpjTTFyNWU1NFJyZW91aw?oc=5",
+      "published_at": "2026-11-30T10:53:14+00:00"
     },
     {
-      "id": "2a697ecfafe5a9",
-      "title": "Se detectaron irregularidades en el transporte de más de 3.200 kilos de alimentos en la Patagonia",
-      "summary": "Se detectaron irregularidades en el transporte de más de 3.200 kilos de alimentos en la Patagonia Argentina.gob.ar",
+      "id": "12d0ffc4d96c09",
+      "title": "El Municipio cerró las actividades por el 25N con una caminata en la costanera",
+      "summary": "El Municipio cerró las actividades por el 25N con una caminata en la costanera Radio de Camioneros",
       "category": "Ruta, salud y seguridad",
-      "source": "Argentina.gob.ar",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWW1jUzRWTWxyaHVuaDJFX2RWOVBTNlRiUG1tSnV2R1NHZGY0RnNRMkpZWWVhMEpzaVRWWFpxODNFM213eWlDenA4RFptNHFWYkN4NktfZ3VLeEVTdUdkYlhjUjRsYXhvejZOUFo4aEk2eXg2QWo3MUkyX0NaYllyOHFIeTlPZ0FrY3RpUFQzSFNLVm9rQ0N3MVR0NmM2dTZVTnYxNktjSjhzNlFyTkZuNC1JZE1fb3NIYlZNSUNzcmxoQQ?oc=5",
-      "published_at": "2026-11-27T21:46:10+00:00"
+      "source": "Radio de Camioneros",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUVUU0xzeXV5bjlyWWJtX1VhYjk2MUhLRndrWW1IRUJyTllwUXJqQlhCb3Q0UWdnU2xIQzBfZUJINnBBclZPalRCSEJPb3haNE4zcUNsSzRHWmJScGNxc24tTDR3WkswOVBENW10bWpVZG54YlBON3BUS1JhSnJzQ0QwZlhiTVlXdjRGNVhzMTdxNE40NXFtM3AtNGZtUTRpVER6UVU1QUNZLXdhT1ZsU0ZR?oc=5",
+      "published_at": "2026-11-29T20:43:46+00:00"
     },
     {
       "id": "f9d74599f1e789",
@@ -182,22 +182,22 @@
       "published_at": "2026-11-20T11:15:01+00:00"
     },
     {
-      "id": "14c2d43480ce8b",
-      "title": "Más barcos, puertos y competitividad: más y mejor transporte para el agro",
-      "summary": "Más barcos, puertos y competitividad: más y mejor transporte para el agro Agrositio",
+      "id": "849b6351030cd2",
+      "title": "La logística de la arena para Vaca Muerta podría reducir costos con un corredor fluvial y marítimo",
+      "summary": "La logística de la arena para Vaca Muerta podría reducir costos con un corredor fluvial y marítimo NoticiasNQN",
       "category": "Logística y puertos",
-      "source": "Agrositio",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPc2xwVkgyRGNZSkZDMWRhbHA0MFJRbWlHSTFJUFN0RFBacFdfYkZNN0l2Y3p3R3N0dnByTWpjaE5Uc3dkUUdvbm9PYmJ0WVAwU0tQRHVMNC0ya3hVbnRWMk9EX2lmQzFJQ0lqdXcxUGJTM2JfUGxwdE9nMlZyR2kzSHFGSldFVS0tSnNvTVVyZEtUZFdjWjY4ZHc3TFBYVHk0M2xUMy1QTlBzM0ZLQ2RDVGpHLTFxM0w1WHZtX1ZZOEtzRjBSdWdfekRkYmRqNHR2MlBaUzZBa2FyTlUzVElnSWlicERNNFhZeVVmclRsVWZSelZTRkpha1NpMkNUVEtaZFYyZDBmYUR6NlJhd09taFZxMkN2Sm1qMTJV?oc=5",
-      "published_at": "2026-11-24T11:25:50+00:00"
+      "source": "NoticiasNQN",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVnlGajJjNEV3VXBJLXVrTGFKYlVJMHRLYS0wVzJHaUppbm5hbkxpaU44ZDdFZTVmSW9YOEhsNGxzd3dVVWtjZlpnS2xPbHZiWWZzSjUyUGpLeXRRdHRZNERtY2F0ZV9VOXZtSXlsV1d5VkdzeE1udldHZ05YNjRoMGZSQ2lNVmdubS1DTHJuVnJHWVBKN2NnaHZaYkFTVjVXVThKbFhnanVENFZUaW5zRml1dXBOdlhxMmNzTUhYb3dZczF4VVIxeGhuRnFacVdSWTJSd2Y5YWdtZER6RVFWZWVFS2tFMndXb05vZtIB8gFBVV95cUxPMDVZSkVGbUxtUWtBd1BFTHB3MGVXbU45ZWRJZkZDQkJwVndFbUpRS0IyMEdzRlZDMWlTWlpzLTE4YmVNZVFaYTEwbnVocV9jUUpfRUlTUVVqbE95UFJVbFA1engtWXU0bDl5b0JlQnZSX3REb1ppaTA0cUM4UGFqSlYyeGppcGJndVZTeFBSdEtmNFVyTlo4cmlWSG5zTnQ0dExtQ1dZVFdHWUN3RzZJOEpCTl9Vc1Z3R0lKOVZtSk5RYXo3VUhGWlY2TXNacEZYVldxeHIwQTlqakN2WXFFejlWMDlyZFNHdU5ENnRlSDV5UQ?oc=5",
+      "published_at": "2026-11-25T10:39:56+00:00"
     },
     {
-      "id": "d986f73402e3d2",
-      "title": "Mercedes-Benz entregó 15 camiones Actros 2651 para operaciones de minería de litio en Argentina",
-      "summary": "Mercedes-Benz entregó 15 camiones Actros 2651 para operaciones de minería de litio en Argentina SuperTruck.com.ar",
+      "id": "7a41bbdc3567b0",
+      "title": "Volvo Trucks Argentina: balance del año, segmentos clave y las próximas novedades en tecnología y productos",
+      "summary": "Volvo Trucks Argentina: balance del año, segmentos clave y las próximas novedades en tecnología y productos 16 Valvulas",
       "category": "Técnica y equipos",
-      "source": "SuperTruck.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1ZtMzE2V0JJZlhQSHJNX2FNU2hnLUVhUTE3X2J2aDFSczJ1M3ZhVnNUdDg4SDl2TkVLVWVSTjdpcTZ2MWo3OC0wdzVveDlfZ3NIdDVvTFhfQzFPenpQdlpiZ2h1MGJzbUNQU3B1UWFlSlRkTVdWZ3VXWWxnSG5vRg?oc=5",
-      "published_at": "2026-11-28T16:00:11+00:00"
+      "source": "16 Valvulas",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcm5FX0RzQ0s0MUp1SnZPQ2JlVkE5MEpZR1NVS3I3Ykx5ZmFUREdEdXJSb3FtMzkteF9hU01SRTJTQl9EU0ZyZE5oSktJOWFKckdIWFFIQUNpMGJVUlZHUFZnN2JZS0ZlbE9mTHJLbm1vaXJYa2FUdkR6TzN2NFBwcV9nSmltTFo4WkhUdWN3ZHB5SDFDQjZVbmdwRlYxOEtOY1kzRzJlSERSdGpLczNSVThEUlFSRTlXbF9JOVVZZzR4UkdxazNMdlZTZU5UYjlicUE?oc=5",
+      "published_at": "2026-11-29T18:04:19+00:00"
     },
     {
       "id": "977635e2ce9dd4",
@@ -209,22 +209,22 @@
       "published_at": "2026-11-20T00:27:13+00:00"
     },
     {
-      "id": "dee45fb3270d24",
-      "title": "Aemet pone la contaminación de los barcos bajo la lupa: mapas más precisos de la calidad del aire en la costa",
-      "summary": "Aemet pone la contaminación de los barcos bajo la lupa: mapas más precisos de la calidad del aire en la costa Prensa Mercosur",
+      "id": "7c624d880c2d85",
+      "title": "Corredores bioceánicos: Chile busca ampliar su alcance logístico regional",
+      "summary": "Corredores bioceánicos: Chile busca ampliar su alcance logístico regional Agenda Logística",
       "category": "Región",
-      "source": "Prensa Mercosur",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdlpjdUE4SUdUcDJDQzd5V1pQQUpkeFB0OURKNTZ3Y2x6V0pCa2hKazY3bnYyeklzVUFOUVlpUy1YRDhqZWdWWHIwSkl1ZjlvTVJEVG9qS2FzVkJPT1RJM0ViYUUtUmpvU3I2UkxRT1ZJeFFTaWNHWW9YZUtsM3NTRzk0OXdFQndRV1JrVU5BTHVSbjF4blNvZG90cEltM1dmeVlXSGdneDM3c1g2c1p0TF90ek5HaGVGTXJTVlFNOHYzY2E1TXZOb29QdWhQZ3lDaWNoZWhVTmNZeTdVaGtGag?oc=5",
-      "published_at": "2026-11-28T13:09:09+00:00"
+      "source": "Agenda Logística",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDZPdldFZzN6VnZUeVA2bjI2UTZLNFRGN1ZQbFlHMmNxMUhvX09uV1VkNXViUUZwZ2tYWmFlWDVjNnRkdDB0NG5va1ozaFBxN2Y3RTRYSXFvd2RuclhqVmxiVFc4YjVhR09Rb0dFYk1KOF81RlY3dGdrZFcxc3lYVHhpVGE1RXVweFBhMldDZ0xkN3o1TmkwclB0YWtfbHM1Z0psc3Zob0tCV0hlVlhfRmFreXBDUUVnYzNJa3U2S0kzVVY4YXpnSTFaTERVQkprZDZGOUlydTBCc05MZWtxY2I3SF9BdEN3NTFBeWw4THNDU3c?oc=5",
+      "published_at": "2026-11-30T09:00:00+00:00"
     },
     {
-      "id": "6e206e33a72402",
-      "title": "Salud Municipal realizará una nueva Jornada de Atención Integral para el Hombre",
-      "summary": "Salud Municipal realizará una nueva Jornada de Atención Integral para el Hombre Radio de Camioneros",
+      "id": "f49adfa690a8de",
+      "title": "Volcó un camión chileno sobre la ruta 40 a la altura de Leleque",
+      "summary": "Volcó un camión chileno sobre la ruta 40 a la altura de Leleque Diario Crónica",
       "category": "Ruta, salud y seguridad",
-      "source": "Radio de Camioneros",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEl2VFVtQUdTWXV5Uk92Ty1vaWduTG5Db0g4VUVKUmlQT3NxR19iaHVnVmlkV0VDdm13Tl9HV0IwVFBVWG5yMFhjNGFGMVdyQVlfV2theXc5SGdqUjJ2SWhDZVd6cUt1bDFveVBLMURjaE05OHpBUGlTMGoxRlZoLUtNX1hua0pWVFRrUVF1dmxlcHc2RmVOamVON0R0NTZycHNfbzFoaVMycTRIek5jdGw3WQ?oc=5",
-      "published_at": "2026-11-27T11:57:09+00:00"
+      "source": "Diario Crónica",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWh1Q3dsX3hTdHd4VFBsZk5Lb0RKd2dPUHZFRk4xRVlhSTFZZ0wxVEZsYjJXb29ERk5pS0M5M284NHJGQ21wM1hWNTF6LU0wTnQ1T2ZINGdXdnY5UkZReVBRVy1pczI1RnhSMVJZS0s2dG1sWUdvTjVsVjZTQ21YV01FaXl2LWREM1U5djNySzI0a29ULXRPSGZzWHNVaDd6a0lWTmdmY0ZTY2VGcTc2NkZjMkVNZ1BwVWdFTVJZZS3SAcYBQVVfeXFMT19LS1ZQWWJfZDNuZk0zTW1kaDhGdjdfcVdFWDlmc3RVR1NmYng5TlZteDlIdVc4aWNEcXlMTVN3enh2UjZGenhacFFaWFNZRjJQSUdKWXhlcGNoN2g3YWtzMHNjTWFKamtBMGJUSTBvWnVFYzg3UE1JcFhRa0hSbjAya3J3RF9oRmM2U3NpZzJRYUFjVVh6MnNYOWhORVF0VXpERW4zX09BQVhvSHR2R2NydmdlZ29EVzFlbHZRX2hUNDl3YkNB?oc=5",
+      "published_at": "2026-11-29T20:30:58+00:00"
     },
     {
       "id": "aaf3e691f5e385",
@@ -236,22 +236,22 @@
       "published_at": "2026-11-18T10:52:24+00:00"
     },
     {
-      "id": "2414af04bdd5a8",
-      "title": "Ley de Cabotaje: Misiones respaldó la apertura del transporte fluvial",
-      "summary": "Ley de Cabotaje: Misiones respaldó la apertura del transporte fluvial Economis",
+      "id": "14c2d43480ce8b",
+      "title": "Más barcos, puertos y competitividad: más y mejor transporte para el agro",
+      "summary": "Más barcos, puertos y competitividad: más y mejor transporte para el agro Agrositio",
       "category": "Logística y puertos",
-      "source": "Economis",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHdjSDRUYTFwV0pWZmJHaGlhRm10S0hWRnozSDcybkE0YzdIMmJELXQ5enc0aUk3ZFpIVkdIQjZ1cVNEaFZMSWRPbl9lNkYwYmVjcExrOEgzVVlmT3Rjak9TakZfdVB3ZnVJZFpiR2FkbG95bkM3bEFzTHRIbTAyeWI4M04ydVBpQjltdno1OFlKWjlUVi0zMw?oc=5",
-      "published_at": "2026-11-24T06:31:27+00:00"
+      "source": "Agrositio",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPc2xwVkgyRGNZSkZDMWRhbHA0MFJRbWlHSTFJUFN0RFBacFdfYkZNN0l2Y3p3R3N0dnByTWpjaE5Uc3dkUUdvbm9PYmJ0WVAwU0tQRHVMNC0ya3hVbnRWMk9EX2lmQzFJQ0lqdXcxUGJTM2JfUGxwdE9nMlZyR2kzSHFGSldFVS0tSnNvTVVyZEtUZFdjWjY4ZHc3TFBYVHk0M2xUMy1QTlBzM0ZLQ2RDVGpHLTFxM0w1WHZtX1ZZOEtzRjBSdWdfekRkYmRqNHR2MlBaUzZBa2FyTlUzVElnSWlicERNNFhZeVVmclRsVWZSelZTRkpha1NpMkNUVEtaZFYyZDBmYUR6NlJhd09taFZxMkN2Sm1qMTJV?oc=5",
+      "published_at": "2026-11-24T11:25:50+00:00"
     },
     {
-      "id": "9efaa972e8a6fb",
-      "title": "Campo Quijano retiró más de diez camiones de residuos en un operativo contra el dengue",
-      "summary": "Campo Quijano retiró más de diez camiones de residuos en un operativo contra el dengue Nuevo Diario de Salta",
+      "id": "3ad88a39a01c67",
+      "title": "Camiones Shacman en Vaca Muerta: amplían la oferta con entrega inmediata y financiación propia",
+      "summary": "Camiones Shacman en Vaca Muerta: amplían la oferta con entrega inmediata y financiación propia Diario Río Negro",
       "category": "Técnica y equipos",
-      "source": "Nuevo Diario de Salta",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDBvSFh0TEVQN1VjeWttTHE3U3V2MVluTzE4OFVnWllHdHJFeHRuQ09XejVYUi1MREpPWl9vb2V2WVFoeWlxVkF3NkRaZFo4ckM2R3dxdVdGaEJaX2dydDFwZ0lLQmVfaEdmZjJuQTRNek9qSWpRdmR6eHZtTTc2TnE4enQ3ejByXzg0SkVHNWJWdUlFdHBtWTlSdEMxT2IwV1Y0UWxJb2d0NEkyVWhpOFJwSTJud3RnRDBBN29B?oc=5",
-      "published_at": "2026-11-27T20:32:53+00:00"
+      "source": "Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTGxTX1R2QW1BeVk4aXFJb2pQNEFuME1FTHV2Ul91YXJlWm1CM3Q5bVJQWFlpa1g0VzRmRHNUWk02MUZUR3phQzdVbkJpd0VPaE11emp1WnBXbjlUakVraUlIX3FsQXdzNDlaYVdIQWhnZXF5ZWpKM3o5cGVSbzU1YTdwaWo5SDNjRGc4WmJ5Vm11OXNvY2hoc3F4OXUyLXhNcTRHV1VsLVIwMWQ5RGtZaXBvb3V6Q0Rmd1FhUG1OSDJRay1Od0gyclVIbXZWbkhSNUJrcG9hMUVmbjVvaXVMRDBGb9IB6wFBVV95cUxPQVVzbHlUdDl1WnFlTkhmbDdoV0ZIYVhtQzVwT3NSd0x2TUIxeWJSVC0xUmlMR0NBN1JOMmx6eEFMal8td0syeF9ibkZHZFplcU5ON3B3SjNKRnJzZVdLNlVESUlhT180NmpUQmFkRjE3QUtOb25seUw3ZFBtR2F2V1hCdmU3YjI1emY3UjhnR0VfekRfQTFjWDFrUU9mNGxBZ3lnRllFdElNM0VVOUw2MkF0QUJiUlF3RTdwZmpSd09weEs2SmlPWnJZQ0N4bHpXZHdGM25rTHUzV2JaOUtCbWVHTDg5Y1F3cENJ?oc=5",
+      "published_at": "2026-11-29T14:19:18+00:00"
     },
     {
       "id": "4e43ba92ff7058",
@@ -263,22 +263,22 @@
       "published_at": "2026-11-16T15:54:52+00:00"
     },
     {
-      "id": "02139eb1dc1e79",
-      "title": "Noticias Mundo",
-      "summary": "Noticias Mundo laradiodelmercosur.com.ar",
+      "id": "f523071c30432c",
+      "title": "Bolivia — Micros en la calle y carga en duda: Santa Cruz ante el paro del transporte",
+      "summary": "Bolivia — Micros en la calle y carga en duda: Santa Cruz ante el paro del transporte Prensa Mercosur",
       "category": "Región",
-      "source": "laradiodelmercosur.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeU5vdDZtcW9CN0lkVE5XcHRNaFBHNEpPZU5kOWgxRGVjZzRudFcxbTFLOE1fWWN2RXI4Z3lQOGZHMy1tQ0w3ZUoxX2tSWUZaa2F2c0FzNDIxMTE3NWctSS1nT2tQVEsxU0YyZTBJVGV6UDR4TEJ4X0cyMWtFRm9YdUdnZE9xVTNVclZUZDFVeU15M2RHNDAteU9uQlJpSHBvVThZRDAxSV9YTTNacjlLSUoyTThNbHRFSDZXeHgzOVFISXpDTFg3VWRydHptdEZl?oc=5",
-      "published_at": "2026-11-28T12:29:33+00:00"
+      "source": "Prensa Mercosur",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEhUbFRpZ3dBaXk0M0IwZ3ZkX1BJMEpfaGZqT25PV1BNOUIwc0tKUzlESEhkU1lhZng3dmJndEMzR0NPekJ3b2N2ZlR6THZaY2kyLXd6NlhLSzR2TlFHZVhIUXFUYVBKa01MNGJuNEt4S0h3MVJsMFk4NHFST2NLclJjZWJuZU1CTGg5QXRTbS1xWlJNVXQwa2tPRW5EQ3hvTWhnTksyUllZdVFMZTZVdC1iUndrdUpXWmQ4WA?oc=5",
+      "published_at": "2026-11-29T13:17:16+00:00"
     },
     {
-      "id": "275ab16615a8aa",
-      "title": "Argentina arrasó a Bahamas y quedó a un paso del Mundial 2027",
-      "summary": "Argentina arrasó a Bahamas y quedó a un paso del Mundial 2027 QZ | Noticias",
+      "id": "1f81eacc9aeca7",
+      "title": "Accidente en avenida Circunvalación: un camión chocó a la altura de la Casa Bomba N° 6",
+      "summary": "Accidente en avenida Circunvalación: un camión chocó a la altura de la Casa Bomba N° 6 Sol Play 91.5",
       "category": "Ruta, salud y seguridad",
-      "source": "QZ | Noticias",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUFnUDdqSmlBOWpXblg1RGtrUUNpWUlTRFpIeExaOXNpTkFFVVREZDJwZC15emhQZFlUSVNDMzdHWDRqM0J3RGUycm9pcmwzQ29LSENmTVQ3cU9XanlTcnItdGtfbkZiTE9QbnUzck8wckdQcnlmSllKQnBVbTVCWWxsZHBsaE1XUE92VHYwTnFkZzBfVUlpX1dKbmx0QQ?oc=5",
-      "published_at": "2026-11-27T03:14:17+00:00"
+      "source": "Sol Play 91.5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGgyWFFRem9Jck1ZOHRUOG9OLU5qZ2hzWkpydFlGVUNKdWpiaUNBWEpYTVVqU05MQUZGWmk1WUN0NWlaaEJpZFFXLTllcElnSkVpZDVRaURSUS1OUkdJTlhMTG9KZllQelJPYnpsektPc1FRVUNsbTVVZ3FwZXlYQ3V6SEVWdVBJVmNYZWtUNHdhUnJRWjRDSjlHQXRMZmlUU3FSazlxdENQT3hiZHlpcQ?oc=5",
+      "published_at": "2026-11-27T21:54:10+00:00"
     },
     {
       "id": "1a9abfb1634d66",
@@ -290,22 +290,22 @@
       "published_at": "2026-11-17T11:02:25+00:00"
     },
     {
-      "id": "ade5e90876236e",
-      "title": "El trigo encabezó las descargas en puertos con 9.152 camiones",
-      "summary": "El trigo encabezó las descargas en puertos con 9.152 camiones Data Portuaria",
+      "id": "2414af04bdd5a8",
+      "title": "Ley de Cabotaje: Misiones respaldó la apertura del transporte fluvial",
+      "summary": "Ley de Cabotaje: Misiones respaldó la apertura del transporte fluvial Economis",
       "category": "Logística y puertos",
-      "source": "Data Portuaria",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUhqU2JEa3BxYm5nYUNrV1RUbmtjNlE5b2h5RU1hWlVUeF9GVFVCZ3dZenUwUzRJWmpzTGdsbVFkcnlMVzIyNzB5LXlxVEw1SFpmUUdPNUxpcTRTSlZjX0JleFpUV0lvaXc3enBrVjV1S3I4S0pZODZab0lNUzNKMmdBVTVOVlBJdl93X2VoN19Kb3kzWFdZdUZrcDZ4N05WQktNVlY5UjdnbHpUOHo0?oc=5",
-      "published_at": "2026-11-23T22:20:34+00:00"
+      "source": "Economis",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHdjSDRUYTFwV0pWZmJHaGlhRm10S0hWRnozSDcybkE0YzdIMmJELXQ5enc0aUk3ZFpIVkdIQjZ1cVNEaFZMSWRPbl9lNkYwYmVjcExrOEgzVVlmT3Rjak9TakZfdVB3ZnVJZFpiR2FkbG95bkM3bEFzTHRIbTAyeWI4M04ydVBpQjltdno1OFlKWjlUVi0zMw?oc=5",
+      "published_at": "2026-11-24T06:31:27+00:00"
     },
     {
-      "id": "de95728c14b536",
-      "title": "¿Cómo impacta el transporte de cargas en el precio de los productos en góndola?",
-      "summary": "¿Cómo impacta el transporte de cargas en el precio de los productos en góndola? Sin Libreto Producciones",
+      "id": "de4cdcbe20e965",
+      "title": "El mal estado de las rutas genera sobrecostos de hasta el 8% en el transporte de cargas",
+      "summary": "El mal estado de las rutas genera sobrecostos de hasta el 8% en el transporte de cargas Diario Textual",
       "category": "Técnica y equipos",
-      "source": "Sin Libreto Producciones",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU2RsMWV5QmI5X2hCNDlUdmJTcThpcXVrZVF3WllpZXV3Yl9BaU8zbDkyUkJZMG8tZldmNzM2ZEZyenBHVHRkdWlkSHg4bW1QYm5lN3M2SzZWSHdibGcySTE3U2ZDNnM3aXhNSDBWaDBsdlFHV3hXZy1WVndNai1CSGtBTWtmY3h4Zkt4QWRBNW5ocWpYMFNlY0RhZ0h4NkUtdHdGRjk4YmxtNDV0el95cFh0Q2diYVk?oc=5",
-      "published_at": "2026-11-27T20:23:23+00:00"
+      "source": "Diario Textual",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTklaa2tRejduR011TnhsVExadDdFdk1abzk0UVFadExfd2dxZ1U5Zk8yRkVGWXNONXI2anBSNU5EY0lkd25OQ3BwTEVZSUNlRk01SUFuVEctdVhnOUhuaDZkRS1sV1YyQ3RhcHU0dWx0ZkFZLTk2LWV0ek84eXpja0VWaEM3N0hnSXZvT0FWaEo2UXJNbEVTSlpxRUd6dlNLRHJZWXI0RGFybWl6SFpTYUQxQm5falNvQnd2TmRfZ0hwSnlLT21rZWQzNGhtU0VwdUt4ZVVYZTc?oc=5",
+      "published_at": "2026-11-29T13:11:18+00:00"
     },
     {
       "id": "e7c76126c9edba",
@@ -317,22 +317,22 @@
       "published_at": "2026-11-16T11:16:05+00:00"
     },
     {
-      "id": "8a39377030969b",
-      "title": "Bolivia — Paz: Bolivia se propone como puente de integración y cooperación para impulsar el crecimiento de Perú y la región",
-      "summary": "Bolivia — Paz: Bolivia se propone como puente de integración y cooperación para impulsar el crecimiento de Perú y la región Prensa Mercosur",
+      "id": "2937168d4bb88a",
+      "title": "Hacia una logística integrada",
+      "summary": "Hacia una logística integrada El Diario - Bolivia",
       "category": "Región",
-      "source": "Prensa Mercosur",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcjlSREtDR0hWdjFhLThPa2ZOTUxHVGp1R0hMeFM3cDN2R0pEX3JLcWFXd2J5Y3FEbFF6a2lQR3UxSGdNVjNYN05RMHlvaHE4MURwTFA1WlRKTWxpOVNTcEJ4a2hTYmtzWUtLVS1nb1IzejJDLXlDOXlfYWFmR01QOVZVX0p1NmhDdU9GVHZGQkF6dkQ1NlE1S0QwZ2RsWEVGWDRwTDBrTjh1LTdaaUpxc0U0UnV3QWZuNVRWcVhrUUc5WmJ1bkpDQXA2eE1iVFpTejhvT3lsMUN1T0Z2bDhhREV1QjJuUGJ6N3JQQTg5X3M?oc=5",
-      "published_at": "2026-11-27T22:31:37+00:00"
+      "source": "El Diario - Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85Y1ZaZTZ2Mmg5WEtxQ21oU3RnUW10RGpVQnZZZHF5aG9DYjFQU2lTZnlncVVQYnlZUzVqM1ZfNzF4b0JtQzJQMzk2cjRDcVdFd1ZUYzUybmhlWkU1dzNUNUp5ZEkyMWg2dWx3d2pFZTA5TFBXclJSYUdXVC0tQQ?oc=5",
+      "published_at": "2026-11-29T11:18:10+00:00"
     },
     {
-      "id": "6a5014376c9e86",
-      "title": "Terrible choque entre un camión y un tractor en Córdoba: un conductor sufrió heridas graves y cortaron la ruta",
-      "summary": "Terrible choque entre un camión y un tractor en Córdoba: un conductor sufrió heridas graves y cortaron la ruta La Voz del Interior",
+      "id": "2a697ecfafe5a9",
+      "title": "Se detectaron irregularidades en el transporte de más de 3.200 kilos de alimentos en la Patagonia",
+      "summary": "Se detectaron irregularidades en el transporte de más de 3.200 kilos de alimentos en la Patagonia Argentina.gob.ar",
       "category": "Ruta, salud y seguridad",
-      "source": "La Voz del Interior",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc3NtTG00a0NJbGVrQjh3VlgtcEdsb1N2TEo0SG1fUGlndHJYZEdsY0FPLW1MbmhnYURaY1gxczZvZlZtWmdQSDh1cTJWUi1WRGRpaUYxaHdIMDItWkp3Yll0Q2JEY2lBZ2tCenFKdnRKcldRWVppQVloaElVV0NXaXliNU5HZGRTSVowUzkySjd6cWJuWmpiNUhzX1c0QlpkVVpuNTUydWNobW0yMkN5ZU1ETllfcGZYUjJEY3M4Wk1JZG1IOFh4V0JsTnhpOTZn?oc=5",
-      "published_at": "2026-11-26T14:31:56+00:00"
+      "source": "Argentina.gob.ar",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWW1jUzRWTWxyaHVuaDJFX2RWOVBTNlRiUG1tSnV2R1NHZGY0RnNRMkpZWWVhMEpzaVRWWFpxODNFM213eWlDenA4RFptNHFWYkN4NktfZ3VLeEVTdUdkYlhjUjRsYXhvejZOUFo4aEk2eXg2QWo3MUkyX0NaYllyOHFIeTlPZ0FrY3RpUFQzSFNLVm9rQ0N3MVR0NmM2dTZVTnYxNktjSjhzNlFyTkZuNC1JZE1fb3NIYlZNSUNzcmxoQQ?oc=5",
+      "published_at": "2026-11-27T21:46:10+00:00"
     },
     {
       "id": "e1762e42e836b5",
@@ -353,13 +353,13 @@
       "published_at": "2026-11-18T02:56:19+00:00"
     },
     {
-      "id": "bd3193fede8b85",
-      "title": "Viajar después de los 50: cómo los viajeros de mediana edad se replantean el transporte hacia y desde los aeropuertos",
-      "summary": "Viajar después de los 50: cómo los viajeros de mediana edad se replantean el transporte hacia y desde los aeropuertos Comercio y Justicia",
+      "id": "d986f73402e3d2",
+      "title": "Mercedes-Benz entregó 15 camiones Actros 2651 para operaciones de minería de litio en Argentina",
+      "summary": "Mercedes-Benz entregó 15 camiones Actros 2651 para operaciones de minería de litio en Argentina SuperTruck.com.ar",
       "category": "Técnica y equipos",
-      "source": "Comercio y Justicia",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR1haMjQ0OUF3RjB0YmNCYndfNm1YT09ITWpjcnhKRFhpeWZDWmUtRXJQX2hYQlExeUtEUDlzdV8wTHFUeUk4S0pfRk9pQ3lQbVZRdmI5RXJHSWl2ZjJlWWwxTWoxc25UTXE0bTA2N1NlcWVHSVQ3VHR6Nk9FZk8yeVFXcWpiX1ltdXhuZ3hXSEhaVGlFWFBhSXRwd3FjX2RCY21XQmVjUGppeTJWY3NjbTNoYlZ0MjdGYUZNZDVzVjAySmx5M1dPTnd6OG92d2xTa0hIVTVZdmRoTVgwM2UtcjA4cUIxcjlzOWZUbw?oc=5",
-      "published_at": "2026-11-27T11:20:06+00:00"
+      "source": "SuperTruck.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1ZtMzE2V0JJZlhQSHJNX2FNU2hnLUVhUTE3X2J2aDFSczJ1M3ZhVnNUdDg4SDl2TkVLVWVSTjdpcTZ2MWo3OC0wdzVveDlfZ3NIdDVvTFhfQzFPenpQdlpiZ2h1MGJzbUNQU3B1UWFlSlRkTVdWZ3VXWWxnSG5vRg?oc=5",
+      "published_at": "2026-11-28T16:00:11+00:00"
     },
     {
       "id": "50c057733d5da3",
@@ -371,22 +371,22 @@
       "published_at": "2026-11-15T21:11:44+00:00"
     },
     {
-      "id": "5d3c45f5543fc5",
-      "title": "El transporte marítimo sigue pagando el costo del conflicto en Oriente Medio",
-      "summary": "El transporte marítimo sigue pagando el costo del conflicto en Oriente Medio MasContainer",
+      "id": "e8cc07e1a4ef5c",
+      "title": "Perú — Ecuador restringe el ingreso de extranjeros por sus fronteras terrestres hasta el 1 de diciembre por las elecciones seccionales",
+      "summary": "Perú — Ecuador restringe el ingreso de extranjeros por sus fronteras terrestres hasta el 1 de diciembre por las elecciones seccionales Prensa Mercosur",
       "category": "Región",
-      "source": "MasContainer",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYTk0R010LV9RS1J2Zl8xWGJDcThSemtRdUx6TWZaTHJSS25maG1PS19SVW8tWVo0OU1zMWZ2SDV4dEJxN0l2b0RaQVIzU0xnckRCM1l1Z0xaQk1xbGY2X195Zi1sNGstRVctUUZ2cE1YZmFkMVRDd0FrckVRWGxSZ3NIUGJVSk5QbTFpa1c2WQ?oc=5",
-      "published_at": "2026-11-27T16:08:18+00:00"
+      "source": "Prensa Mercosur",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdkVJa3VvMDFiZXJBUnd5ZHhMRzhGakpiYktHeXp5ODNjM2xzUlFpTTcyM2RxQVVVQzg3eGZuMWhqVUNhenZ2TnpfbU1wMTRUckJLQ0FCVXFTdlEtT0lyMnBKOTFNeTdGTmI5b0dkUWE2UExQQWFrMDVPRDBGa0pEdWNJS0FCZlcwTmtVUXhqc1o0SXg1OG5UWS02SU9ybk90U2R3VldPVGFTY2dFUklSX0FnSlZLZ1pEMGtNb29Wa2s0eHBTb21BOUhVOGZZeWhYekd2eFRZdHRhR2hsTXYyTTZoRHRNcXFXbjZURFBfN2g2T3V1alRzaTktSjA2OHNt?oc=5",
+      "published_at": "2026-11-29T10:42:05+00:00"
     },
     {
-      "id": "2d2b3e5815758e",
-      "title": "Violento choque entre tres camiones terminó con uno terminó al borde del río Paraná",
-      "summary": "Violento choque entre tres camiones terminó con uno terminó al borde del río Paraná Cadena 3 Argentina",
+      "id": "6e206e33a72402",
+      "title": "Salud Municipal realizará una nueva Jornada de Atención Integral para el Hombre",
+      "summary": "Salud Municipal realizará una nueva Jornada de Atención Integral para el Hombre Radio de Camioneros",
       "category": "Ruta, salud y seguridad",
-      "source": "Cadena 3 Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNazhZTVFTRXJEczk5MlkwMG14Rnl3V2Q2c1ZRTVRTTlVWNFg3eGYzOE1zYVI5T1lwZS1STVNuZzRuUWdyM0t5cFh2ZERHampvTU5tVGZndy1ONjc4b1RDQi1yaExaRkhMRlh1M0xMSnM5bFJsaFIxZm9FRnZZQ29xZ1dnSE9pSVNucUhYZlNrZ0pSTC1Yc2ZRcnpmbEc1REUzbGRVNVl0UFplWUtuWl9zUl9sQzJXbnZEQWlCTkRpUVhVSU1fZ1BpY19VbG5OUUdFNzh2N01UTEktaWM?oc=5",
-      "published_at": "2026-11-25T19:03:33+00:00"
+      "source": "Radio de Camioneros",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEl2VFVtQUdTWXV5Uk92Ty1vaWduTG5Db0g4VUVKUmlQT3NxR19iaHVnVmlkV0VDdm13Tl9HV0IwVFBVWG5yMFhjNGFGMVdyQVlfV2theXc5SGdqUjJ2SWhDZVd6cUt1bDFveVBLMURjaE05OHpBUGlTMGoxRlZoLUtNX1hua0pWVFRrUVF1dmxlcHc2RmVOamVON0R0NTZycHNfbzFoaVMycTRIek5jdGw3WQ?oc=5",
+      "published_at": "2026-11-27T11:57:09+00:00"
     },
     {
       "id": "cb3bbf0a3d2059",
@@ -407,13 +407,13 @@
       "published_at": "2026-11-17T16:30:34+00:00"
     },
     {
-      "id": "e749b38011696e",
-      "title": "Piden sanear el sector de desvío de camiones de Rivera por la acumulación de neumáticos y residuos",
-      "summary": "Piden sanear el sector de desvío de camiones de Rivera por la acumulación de neumáticos y residuos Diario de Rivera",
+      "id": "9efaa972e8a6fb",
+      "title": "Campo Quijano retiró más de diez camiones de residuos en un operativo contra el dengue",
+      "summary": "Campo Quijano retiró más de diez camiones de residuos en un operativo contra el dengue Nuevo Diario de Salta",
       "category": "Técnica y equipos",
-      "source": "Diario de Rivera",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ19xUzhpVHZxU3hwSEFUcXJOM1RDNU1ZNThYUExVZXZncUpDV2lxS09aM3JibXI2NFlsX25yelUzcXV6WWt2RGpYZ3pPVlJQN2MzNlF2T05EZGdRNF9IV0FjaktYX1gyTjdjdzZEbEhaYlQ3X0JNdU5OZ1p4dHQ0aU85X0lhT0pOTG1HNlY3QVFyY1N1MzBqN1laOTBLSzNkUU5oNnh4Q2pBM1gxY1ZQWjM0SjdjUTVLaHR2dWVXMHVkOE9oMUVVbzNGZmlxdUpDUXU2QTliTzQwNDU1?oc=5",
-      "published_at": "2026-11-26T18:17:44+00:00"
+      "source": "Nuevo Diario de Salta",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDBvSFh0TEVQN1VjeWttTHE3U3V2MVluTzE4OFVnWllHdHJFeHRuQ09XejVYUi1MREpPWl9vb2V2WVFoeWlxVkF3NkRaZFo4ckM2R3dxdVdGaEJaX2dydDFwZ0lLQmVfaEdmZjJuQTRNek9qSWpRdmR6eHZtTTc2TnE4enQ3ejByXzg0SkVHNWJWdUlFdHBtWTlSdEMxT2IwV1Y0UWxJb2d0NEkyVWhpOFJwSTJud3RnRDBBN29B?oc=5",
+      "published_at": "2026-11-27T20:32:53+00:00"
     },
     {
       "id": "66e0a58a1f1927",
@@ -425,22 +425,22 @@
       "published_at": "2026-11-12T03:01:00+00:00"
     },
     {
-      "id": "a66c42e515edb3",
-      "title": "Transporte convoca paro nacional indefinido desde el 30 de noviembre || La Cámara Nacional de Comercio advirtió que la fórmula del diésel «está mal hecha».",
-      "summary": "Transporte convoca paro nacional indefinido desde el 30 de noviembre || La Cámara Nacional de Comercio advirtió que la fórmula del diésel «está mal hecha». Prensa Mercosur",
+      "id": "dee45fb3270d24",
+      "title": "Aemet pone la contaminación de los barcos bajo la lupa: mapas más precisos de la calidad del aire en la costa",
+      "summary": "Aemet pone la contaminación de los barcos bajo la lupa: mapas más precisos de la calidad del aire en la costa Prensa Mercosur",
       "category": "Región",
       "source": "Prensa Mercosur",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNjB4R2htYWlnLUlnNWhVbTZsNUl3NVJ6dzRoTTBIaWlHT21jUGt3SzJneFA1cHFCNG51dkxhQUFnUktycDFlVWtkcUowMFAyd29NR2RmZHRGZjFzU21NVDEzQXFES0pHdVY0bWZ3WUl1TGs1MXJ5RFU0UGhsTEtkUU9WUTkwU0V4U01fXzZXMUNtaEFNel9IRmNjdWNnTG5mM2FJZm1HR2hFU0NKd3k1dm1oeVQtMXFXdkY0V1ZyVVlGeXZnM3YxZndBbnl1TW5tU1dfbHV3bGNLN24tZmYwLXJSOU5IMC1maElSMlZCbzZGa2hQQk83eFZuXy1aTGJJTEk3WFBWRDkyMFd5N0I0Mk10MUdBTFE?oc=5",
-      "published_at": "2026-11-27T12:33:19+00:00"
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdlpjdUE4SUdUcDJDQzd5V1pQQUpkeFB0OURKNTZ3Y2x6V0pCa2hKazY3bnYyeklzVUFOUVlpUy1YRDhqZWdWWHIwSkl1ZjlvTVJEVG9qS2FzVkJPT1RJM0ViYUUtUmpvU3I2UkxRT1ZJeFFTaWNHWW9YZUtsM3NTRzk0OXdFQndRV1JrVU5BTHVSbjF4blNvZG90cEltM1dmeVlXSGdneDM3c1g2c1p0TF90ek5HaGVGTXJTVlFNOHYzY2E1TXZOb29QdWhQZ3lDaWNoZWhVTmNZeTdVaGtGag?oc=5",
+      "published_at": "2026-11-28T13:09:09+00:00"
     },
     {
-      "id": "a2ae50f752ac58",
-      "title": "Tremendo choque: camionero impactó de lleno contra un puente",
-      "summary": "Tremendo choque: camionero impactó de lleno contra un puente 0223.com.ar",
+      "id": "275ab16615a8aa",
+      "title": "Argentina arrasó a Bahamas y quedó a un paso del Mundial 2027",
+      "summary": "Argentina arrasó a Bahamas y quedó a un paso del Mundial 2027 QZ | Noticias",
       "category": "Ruta, salud y seguridad",
-      "source": "0223.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXVfd3Jhc1RXcnQ1OVlsdGJ5YW9OV2RaVE52MUZxUlcwNWFRQUNvYkJOVkppMmJlU2FZT2dPeU03bXI4MmJDMUxQZVhWQ09sOWV4aWdsbHVBUWlpWTRPTlBkZmpuUENWNnU4NVRwZW1xcHZHb09uc01DQWpmWTVpVDdGSHFJZ0ROZFlZNWMyYmJzcGFiMi1aR3pybndsRDYyMldBcUg2cEREOVFn?oc=5",
-      "published_at": "2026-11-25T14:22:00+00:00"
+      "source": "QZ | Noticias",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUFnUDdqSmlBOWpXblg1RGtrUUNpWUlTRFpIeExaOXNpTkFFVVREZDJwZC15emhQZFlUSVNDMzdHWDRqM0J3RGUycm9pcmwzQ29LSENmTVQ3cU9XanlTcnItdGtfbkZiTE9QbnUzck8wckdQcnlmSllKQnBVbTVCWWxsZHBsaE1XUE92VHYwTnFkZzBfVUlpX1dKbmx0QQ?oc=5",
+      "published_at": "2026-11-27T03:14:17+00:00"
     },
     {
       "id": "ce079a9571ef66",
@@ -461,13 +461,13 @@
       "published_at": "2026-11-16T19:01:31+00:00"
     },
     {
-      "id": "e7615c4e903075",
-      "title": "El Volvo FH Total Safety se lanza en Argentina con nueva cabina y mayor seguridad para cargas peligrosas",
-      "summary": "El Volvo FH Total Safety se lanza en Argentina con nueva cabina y mayor seguridad para cargas peligrosas SuperTruck.com.ar",
+      "id": "de95728c14b536",
+      "title": "¿Cómo impacta el transporte de cargas en el precio de los productos en góndola?",
+      "summary": "¿Cómo impacta el transporte de cargas en el precio de los productos en góndola? Sin Libreto Producciones",
       "category": "Técnica y equipos",
-      "source": "SuperTruck.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObk1uNEVQT0hybnMzWXJKTzNBNHlhVDF0RHh2b2p3Z1BSYkxGWmFnVHVpTHUybFNMWU9mRmF4ZE9Vc0JyTk1sQ3M3aXpWRVlSYUJUMFlYZVFIQ3hjbEF4aXUwUmNNLVgxVFRUTU82TExoSnZUcWtLSVM5WDZRZDlnNUF1Q3ZXY05ZcFFEQzdB?oc=5",
-      "published_at": "2026-11-26T17:37:38+00:00"
+      "source": "Sin Libreto Producciones",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU2RsMWV5QmI5X2hCNDlUdmJTcThpcXVrZVF3WllpZXV3Yl9BaU8zbDkyUkJZMG8tZldmNzM2ZEZyenBHVHRkdWlkSHg4bW1QYm5lN3M2SzZWSHdibGcySTE3U2ZDNnM3aXhNSDBWaDBsdlFHV3hXZy1WVndNai1CSGtBTWtmY3h4Zkt4QWRBNW5ocWpYMFNlY0RhZ0h4NkUtdHdGRjk4YmxtNDV0el95cFh0Q2diYVk?oc=5",
+      "published_at": "2026-11-27T20:23:23+00:00"
     },
     {
       "id": "e0600495c92c38",
@@ -479,22 +479,22 @@
       "published_at": "2026-11-11T20:09:54+00:00"
     },
     {
-      "id": "7d6d7a0ecf5447",
-      "title": "Volvo Trucks Argentina participó de Fenatran 2026",
-      "summary": "Volvo Trucks Argentina participó de Fenatran 2026 autotest.com.ar",
+      "id": "02139eb1dc1e79",
+      "title": "Noticias Mundo",
+      "summary": "Noticias Mundo laradiodelmercosur.com.ar",
       "category": "Región",
-      "source": "autotest.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81MFFiV3Q2RUFhOG1YRm9qN0NqbDlTelRGeURuNzVmSDJuTGYxeHJwMzEyWW9ZbVh0eUViYkpWMWNMWUNqR0hvRnE1cnRsQnZoRmpvemhNSXhGZjNDWDl0Q0tlN0d5Q21oUWVQem9KQ2hLMkRIdG1ER29NdXZLUQ?oc=5",
-      "published_at": "2026-11-27T10:40:44+00:00"
+      "source": "laradiodelmercosur.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeU5vdDZtcW9CN0lkVE5XcHRNaFBHNEpPZU5kOWgxRGVjZzRudFcxbTFLOE1fWWN2RXI4Z3lQOGZHMy1tQ0w3ZUoxX2tSWUZaa2F2c0FzNDIxMTE3NWctSS1nT2tQVEsxU0YyZTBJVGV6UDR4TEJ4X0cyMWtFRm9YdUdnZE9xVTNVclZUZDFVeU15M2RHNDAteU9uQlJpSHBvVThZRDAxSV9YTTNacjlLSUoyTThNbHRFSDZXeHgzOVFISXpDTFg3VWRydHptdEZl?oc=5",
+      "published_at": "2026-11-28T12:29:33+00:00"
     },
     {
-      "id": "60c84c9bc617ab",
-      "title": "Video: un camión con la batea levantada chocó contra un puente y generó un caos",
-      "summary": "Video: un camión con la batea levantada chocó contra un puente y generó un caos Infobae",
+      "id": "6a5014376c9e86",
+      "title": "Terrible choque entre un camión y un tractor en Córdoba: un conductor sufrió heridas graves y cortaron la ruta",
+      "summary": "Terrible choque entre un camión y un tractor en Córdoba: un conductor sufrió heridas graves y cortaron la ruta La Voz del Interior",
       "category": "Ruta, salud y seguridad",
-      "source": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHJOclRNSC0xYmtGMWJ4TEtQYWNVaEpQai1Lb1hyaDFOV2xtemFESDBEM2VZN0dsekd5N2d4WkRPdDc0Y3pBSXBpa2dYYmg4RmVIZzNHSC1abWdiWG5Gb1VBSjkyeFFrTkdMSXhIaEpENTdmdXVRelpldnQ4UThfeExYdWhVVkNoUEpQcjY3RDlYNVYxb2JDYTMyQ2VveWR5YU40U0haZlkxbnpPcS1OeWhuczQzUmpGdWlsZktMUTXSAdsBQVVfeXFMT3FlS0kxaTlDOUlOc010RE5lSEpaTFhxVXZtUEhycWZBRDkyejdaTDRQb1h0WU5rQXNTS0FIeDI3UGRLMmJiejBZS182NDNDLXhXUC1oSkRDeUtfNVVPNS1MWnZ1VHQ4bGRYUFVWeGtFUkQ4d1pwVGh6QWlreGF4UzVRdG13YWJ2ZVRRV2NrRzFfSDlGam40cHY4Qk83TFVMWTBVdlNYam56NFR1VkNJQUJ0LURLOTZ5Qi1XUE4zbk9LYjZkUjBaVGpOZ0xCVkNaeWJ3cGktTnNWOG1z?oc=5",
-      "published_at": "2026-11-25T13:41:00+00:00"
+      "source": "La Voz del Interior",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc3NtTG00a0NJbGVrQjh3VlgtcEdsb1N2TEo0SG1fUGlndHJYZEdsY0FPLW1MbmhnYURaY1gxczZvZlZtWmdQSDh1cTJWUi1WRGRpaUYxaHdIMDItWkp3Yll0Q2JEY2lBZ2tCenFKdnRKcldRWVppQVloaElVV0NXaXliNU5HZGRTSVowUzkySjd6cWJuWmpiNUhzX1c0QlpkVVpuNTUydWNobW0yMkN5ZU1ETllfcGZYUjJEY3M4Wk1JZG1IOFh4V0JsTnhpOTZn?oc=5",
+      "published_at": "2026-11-26T14:31:56+00:00"
     },
     {
       "id": "5dd8360044e944",
@@ -506,22 +506,22 @@
       "published_at": "2026-11-11T17:00:29+00:00"
     },
     {
-      "id": "a2c49731e2d65d",
-      "title": "ARLOG apuesta a atraer a los más jóvenes para liderar la transformación logística: balance del 33° Encuentro Anual",
-      "summary": "ARLOG apuesta a atraer a los más jóvenes para liderar la transformación logística: balance del 33° Encuentro Anual Webpicking",
+      "id": "41b50f60e1caa6",
+      "title": "Vaca Muerta gana contratos de exportación: GasAndes comprometió transporte de gas por hasta 35 años",
+      "summary": "Vaca Muerta gana contratos de exportación: GasAndes comprometió transporte de gas por hasta 35 años El Economista - Últimas noticias económicas y financieras",
       "category": "Logística y puertos",
-      "source": "Webpicking",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWEZJclhZV0s4TFZVMTl3OG9XTTI4b2hwTlE4T3ZvcWlwUHgyVWRuN2hjbWhIN29lT0ViVmNoX2RTQ0toT19sV3V3MW5fQUJvOVZFZjZ1Slg5dnptMTlvbTAzb1ZQa0NWLTk3aWRzblF2NXpFVklpY1ZhUkxTQ1dhRXhiOWJxcFJ3SFdFczFiWEpaUkpBWGxRSHZvdk5vSHNFVzBhM1drWU1HdXg3WTBJS0l2SDF6U0xhamZIQkdkLXJRTVhqdC1mczNiQ3lSUy1NTGc?oc=5",
-      "published_at": "2026-11-14T20:26:30+00:00"
+      "source": "El Economista - Últimas noticias económicas y financieras",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGJ5MG5oUDVjZXk0R0NFNHJ0NHNBaTNtcG42SzFOV3NCbjV3eU53U1JyVVBVN25ncm14dm4zaDF1UnZMX2dpMVRvLVE0ZkJta0lZWlR4NllwN1YteDRtWExBVUxXbHViQm91cHBNSDJKS1hVaUk0SnJ5eVJCUFhnQ2lfZTJzd2x4blVNMEdpTVc2MnhvQ21kMTY4TFlaTEI3QV9NSDFiTlNKOWU5VzVxZXNKVndYTHZ4ZWJoVkxVTldQaWPSAcgBQVVfeXFMT1gwUDViMGVQdVFVRmRiOGtWMFAtaUZabjVhQXVmNGtHSWFsRHoyRVlHd1VNOUc5c0t4Q2NYeFp2bkFUUlk3Rl93OFpadVF4MnhSNmlSRVZGRXhjZkJteXZzQzlmWkxHdkhDREFuaHlRc2liak5IWWI2Q0xCLTNrUWtDX2JMd3Z4VlltLVAtTWFVY3FnbXRveW5idFJOWFRtR0hyNEpHcTNWTXJxME94dnB3TzU4bVJxSnB4X29hY2ctZWJGUzBrX20?oc=5",
+      "published_at": "2026-11-16T08:00:00+00:00"
     },
     {
-      "id": "f13bc49ca6463c",
-      "title": "Falta de combustible y camiones en mal estado afectan recolección de basura en Asunción",
-      "summary": "Falta de combustible y camiones en mal estado afectan recolección de basura en Asunción ADN Paraguayo",
+      "id": "bd3193fede8b85",
+      "title": "Viajar después de los 50: cómo los viajeros de mediana edad se replantean el transporte hacia y desde los aeropuertos",
+      "summary": "Viajar después de los 50: cómo los viajeros de mediana edad se replantean el transporte hacia y desde los aeropuertos Comercio y Justicia",
       "category": "Técnica y equipos",
-      "source": "ADN Paraguayo",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzVHOXFjRmRTU3FQMmRlNzVfVXpldHUzRzVoc1Mwejk2dlhXSGJjTTJ6TjUtZ1ktYmVjajViWnVHejZUdV91WmMxdnZFLXM4XzJFRV9pNHotM0twQUFPNUhHZUt1VjlaMFhyTmt3NHVienB6MEo1VHZEZ3BlQks4cUE2NmUyTnhlazA2RkJGaG5KUEhESmpMMlVUaURRZE4zWFV2MFVCRWx1c1F0LUFQRWNaVVRSVk9UTWc?oc=5",
-      "published_at": "2026-11-26T15:25:59+00:00"
+      "source": "Comercio y Justicia",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR1haMjQ0OUF3RjB0YmNCYndfNm1YT09ITWpjcnhKRFhpeWZDWmUtRXJQX2hYQlExeUtEUDlzdV8wTHFUeUk4S0pfRk9pQ3lQbVZRdmI5RXJHSWl2ZjJlWWwxTWoxc25UTXE0bTA2N1NlcWVHSVQ3VHR6Nk9FZk8yeVFXcWpiX1ltdXhuZ3hXSEhaVGlFWFBhSXRwd3FjX2RCY21XQmVjUGppeTJWY3NjbTNoYlZ0MjdGYUZNZDVzVjAySmx5M1dPTnd6OG92d2xTa0hIVTVZdmRoTVgwM2UtcjA4cUIxcjlzOWZUbw?oc=5",
+      "published_at": "2026-11-27T11:20:06+00:00"
     },
     {
       "id": "5c61666b32db17",
@@ -533,22 +533,22 @@
       "published_at": "2026-11-11T13:25:54+00:00"
     },
     {
-      "id": "38a5d5fef6eefb",
-      "title": "Accesos terrestres a los puertos, principal debilidad logística de Perú según la APN",
-      "summary": "Accesos terrestres a los puertos, principal debilidad logística de Perú según la APN Data Portuaria",
+      "id": "8a39377030969b",
+      "title": "Bolivia — Paz: Bolivia se propone como puente de integración y cooperación para impulsar el crecimiento de Perú y la región",
+      "summary": "Bolivia — Paz: Bolivia se propone como puente de integración y cooperación para impulsar el crecimiento de Perú y la región Prensa Mercosur",
       "category": "Región",
-      "source": "Data Portuaria",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkhrQmJqa3BfLUV2S1JlWERCS1pGNlFPRG5IUXNMWlQ3NldKcDRDM0l2YmpzZzg3LUNqOEVSMTJWUjZDemRuaDdPbE9HUTJkWko4V0RMdkhJVXFRWW0yWjRvUDR6YWF4b3RLbU5nYkJGaEFUNTlxbFBrc1JSYk9kWGNPMjhpa042b1JLWVJRdUFjbjA3YVJnUkRPNWppTTdXbTJHeVdIbnUwVWVKMklZWnV5RmRmbU5adDczenBIMjBReGY1TVg3dXJyRmw?oc=5",
-      "published_at": "2026-11-27T05:05:10+00:00"
+      "source": "Prensa Mercosur",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcjlSREtDR0hWdjFhLThPa2ZOTUxHVGp1R0hMeFM3cDN2R0pEX3JLcWFXd2J5Y3FEbFF6a2lQR3UxSGdNVjNYN05RMHlvaHE4MURwTFA1WlRKTWxpOVNTcEJ4a2hTYmtzWUtLVS1nb1IzejJDLXlDOXlfYWFmR01QOVZVX0p1NmhDdU9GVHZGQkF6dkQ1NlE1S0QwZ2RsWEVGWDRwTDBrTjh1LTdaaUpxc0U0UnV3QWZuNVRWcVhrUUc5WmJ1bkpDQXA2eE1iVFpTejhvT3lsMUN1T0Z2bDhhREV1QjJuUGJ6N3JQQTg5X3M?oc=5",
+      "published_at": "2026-11-27T22:31:37+00:00"
     },
     {
-      "id": "2d060e5e839874",
-      "title": "El camionero que chocó contra el puente de Pigüé explicó que \"fue un descuido\"",
-      "summary": "El camionero que chocó contra el puente de Pigüé explicó que \"fue un descuido\" La Brújula 24",
+      "id": "2d2b3e5815758e",
+      "title": "Violento choque entre tres camiones terminó con uno terminó al borde del río Paraná",
+      "summary": "Violento choque entre tres camiones terminó con uno terminó al borde del río Paraná Cadena 3 Argentina",
       "category": "Ruta, salud y seguridad",
-      "source": "La Brújula 24",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUUk4ZjFsVHJobTVwOFRMQ3ktVko1NE8xaWhlNHQxNFZxR0FMWGdCVnFHVVFyaEFhR0FUYk45Rm1yRWZSWXdjdXdwNjZKckt5OHhXVzhjdTBkemZERVBJM2pzWEx1UXh5WEZ5bmN0M1pjZ0JWZjhyMlZkdjdlLWxxc0dSa3VRNUliRnlNSEdsU1d2eUR0eU84LWRMUVB0c0pDMlhnZldfR0lCNlhMQUgtblhDNHRYeEFoNHdZQ0MweC1CcTJTdFpZUHp3?oc=5",
-      "published_at": "2026-11-25T12:23:26+00:00"
+      "source": "Cadena 3 Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNazhZTVFTRXJEczk5MlkwMG14Rnl3V2Q2c1ZRTVRTTlVWNFg3eGYzOE1zYVI5T1lwZS1STVNuZzRuUWdyM0t5cFh2ZERHampvTU5tVGZndy1ONjc4b1RDQi1yaExaRkhMRlh1M0xMSnM5bFJsaFIxZm9FRnZZQ29xZ1dnSE9pSVNucUhYZlNrZ0pSTC1Yc2ZRcnpmbEc1REUzbGRVNVl0UFplWUtuWl9zUl9sQzJXbnZEQWlCTkRpUVhVSU1fZ1BpY19VbG5OUUdFNzh2N01UTEktaWM?oc=5",
+      "published_at": "2026-11-25T19:03:33+00:00"
     },
     {
       "id": "d50937cf518f9a",
@@ -560,22 +560,22 @@
       "published_at": "2026-11-11T14:27:04+00:00"
     },
     {
-      "id": "c0661fcfcc9679",
-      "title": "Transporte de cargas: el peaje se extenderá a ejes clave hacia puertos y fronteras",
-      "summary": "Transporte de cargas: el peaje se extenderá a ejes clave hacia puertos y fronteras Infobae",
+      "id": "a2c49731e2d65d",
+      "title": "ARLOG apuesta a atraer a los más jóvenes para liderar la transformación logística: balance del 33° Encuentro Anual",
+      "summary": "ARLOG apuesta a atraer a los más jóvenes para liderar la transformación logística: balance del 33° Encuentro Anual Webpicking",
       "category": "Logística y puertos",
-      "source": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnlsX196Ylk1SlJWME5KSjJ3TWFYd2piNTFqM01hdm1LbGVKY24zdjl4V3dJOVgzd0ctZlM2SVQwZjF4NlV2SFlCMXBPRmdMenFpU2xnM3NKVXhVMWtRSFRlTjJaNjVzcTRJUjJzbWNaLWFCbkxJR05SSFNYRFhfVWpqY1BnWGRON2FtWGRPMERXWVNXN2JnMGRlUTVTSERuZW1JYS0wWF9nRXJDcV9tMXZZVC03TDVIS1FvT25jZjhud9IB3AFBVV95cUxPUUJYaXpJbi16S3BIWVpQY3pjZ0ZtVDMtb2lRaWhfZXBVX0JmUXhYMXlrRktYOUEwdFgxX3QzV2FDcmlxWFJhRUNYekpHWWE4QjVPMkxBS2lHcUlhQzlPek1DRlhwaHBnY3lQVHNlRUNSUVBhaWFramZhU2N2eEZHOHFsMjVRZFU2X2tncGR5UzRYaE45aGpDdjdTME4xNEtFZ3BfQ091UGM3UFVxVVQ2RW0waWxJc3NubWt4YUR5X0dzQ01lTDJMWXJTd0ZhNlpQRmsweV9XWHRjREQ4?oc=5",
-      "published_at": "2026-11-13T14:41:35+00:00"
+      "source": "Webpicking",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWEZJclhZV0s4TFZVMTl3OG9XTTI4b2hwTlE4T3ZvcWlwUHgyVWRuN2hjbWhIN29lT0ViVmNoX2RTQ0toT19sV3V3MW5fQUJvOVZFZjZ1Slg5dnptMTlvbTAzb1ZQa0NWLTk3aWRzblF2NXpFVklpY1ZhUkxTQ1dhRXhiOWJxcFJ3SFdFczFiWEpaUkpBWGxRSHZvdk5vSHNFVzBhM1drWU1HdXg3WTBJS0l2SDF6U0xhamZIQkdkLXJRTVhqdC1mczNiQ3lSUy1NTGc?oc=5",
+      "published_at": "2026-11-14T20:26:30+00:00"
     },
     {
-      "id": "4c1c00ddd734d5",
-      "title": "La calidad del gas y los costos de transporte, dos obstáculos para ampliar las exportaciones de Vaca Muerta a Brasil",
-      "summary": "La calidad del gas y los costos de transporte, dos obstáculos para ampliar las exportaciones de Vaca Muerta a Brasil econojournal.com.ar",
+      "id": "e749b38011696e",
+      "title": "Piden sanear el sector de desvío de camiones de Rivera por la acumulación de neumáticos y residuos",
+      "summary": "Piden sanear el sector de desvío de camiones de Rivera por la acumulación de neumáticos y residuos Diario de Rivera",
       "category": "Técnica y equipos",
-      "source": "econojournal.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR25hMXY2enpZd0dZMlM1TnU1TFczT2IyR3NBdGpUVGdncXZTUDVxSWFKVTJoWWlfTkFfTGdoZHpscW1MNG1ROW92S1RYcmFhb1EyV01PdVNLc0c2enJsWnZjTWVWNWxnR052amhkdjA2Yl8yRThCTENIMUItZ3VHcC1JdFdvWnRCU2RMZS1tREJZa2ZPaVZuN1NEbTZrSDF0VmJV?oc=5",
-      "published_at": "2026-11-25T22:53:13+00:00"
+      "source": "Diario de Rivera",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ19xUzhpVHZxU3hwSEFUcXJOM1RDNU1ZNThYUExVZXZncUpDV2lxS09aM3JibXI2NFlsX25yelUzcXV6WWt2RGpYZ3pPVlJQN2MzNlF2T05EZGdRNF9IV0FjaktYX1gyTjdjdzZEbEhaYlQ3X0JNdU5OZ1p4dHQ0aU85X0lhT0pOTG1HNlY3QVFyY1N1MzBqN1laOTBLSzNkUU5oNnh4Q2pBM1gxY1ZQWjM0SjdjUTVLaHR2dWVXMHVkOE9oMUVVbzNGZmlxdUpDUXU2QTliTzQwNDU1?oc=5",
+      "published_at": "2026-11-26T18:17:44+00:00"
     },
     {
       "id": "7ff34ea6ca0d17",
@@ -587,22 +587,22 @@
       "published_at": "2026-11-10T12:19:55+00:00"
     },
     {
-      "id": "f86ef91f58b8bd",
-      "title": "Colombia Internacional | CCI lidera la agenda de transformación de Colombia: megaproyectos, inversiones millonarias y una nueva apuesta por la competitividad internacional",
-      "summary": "Colombia Internacional | CCI lidera la agenda de transformación de Colombia: megaproyectos, inversiones millonarias y una nueva apuesta por la competitividad internacional Prensa Mercosur",
+      "id": "5d3c45f5543fc5",
+      "title": "El transporte marítimo sigue pagando el costo del conflicto en Oriente Medio",
+      "summary": "El transporte marítimo sigue pagando el costo del conflicto en Oriente Medio MasContainer",
       "category": "Región",
-      "source": "Prensa Mercosur",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxONzJGUlBrUU1pN0hYeWtSTnYxUjlMeGlBclpJYWJFc3V4aTFGcEU4TkFEUHJBa2VRT0tpZHpwM25NQ0U4X3U1MXpJOGJvLXNqVDNVMTJ2U2pYbDZzT2RsS3dLUVhIZGVhX0lqQ2xlYnpyR3N1MldHODdBVnFCNlBwWlZUMG1CSU52d0VmMG92bjZKVGtXOUFSWXhmU2YwLTRMamxQcUNZa1dSekoxbGFKM093SDNHWXVWZ05FclBBUXVGV05kWm5QVi1GaUhuQU9LMzdNQkNXV3BZVndsNGJydHF4NEVjSVkzMEJBcnNFYnZiOUpZRmlYemR4cUJ4TnpTbmVRM2VPb0pKYmVRZEJEUG5oeXVwMXVKbTF3OU55RTJYazNzc05UM3NsTHZSdU0?oc=5",
-      "published_at": "2026-11-26T20:30:08+00:00"
+      "source": "MasContainer",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYTk0R010LV9RS1J2Zl8xWGJDcThSemtRdUx6TWZaTHJSS25maG1PS19SVW8tWVo0OU1zMWZ2SDV4dEJxN0l2b0RaQVIzU0xnckRCM1l1Z0xaQk1xbGY2X195Zi1sNGstRVctUUZ2cE1YZmFkMVRDd0FrckVRWGxSZ3NIUGJVSk5QbTFpa1c2WQ?oc=5",
+      "published_at": "2026-11-27T16:08:18+00:00"
     },
     {
-      "id": "5b1966ed86916b",
-      "title": "Dos camiones chocaron en la Ruta 35: un camionero quedó atrapado y debió ser rescatado",
-      "summary": "Dos camiones chocaron en la Ruta 35: un camionero quedó atrapado y debió ser rescatado En Boca de Todos HD",
+      "id": "a2ae50f752ac58",
+      "title": "Tremendo choque: camionero impactó de lleno contra un puente",
+      "summary": "Tremendo choque: camionero impactó de lleno contra un puente 0223.com.ar",
       "category": "Ruta, salud y seguridad",
-      "source": "En Boca de Todos HD",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTNvUkNNbVRnMHhOVHA1MkVlZ09rNnlOTzVBSVplQW1HXzU2c1YyZnNWdzVXT0VJZXJ0WW43R0N3T3BUSmJubzN4V3FFQjZfZzhONVhTcGt5WDhhV0R2ZHFRYmFhV0JjODQ5MHhKbDdQRmNTRE5hT3J6b21JSmpMb2hOQVYza1BONmtOU21ZSWdPMkYyWHdFZ1ZXa0FYNFN2WmZqdWdwcUFWWGwwUFh3bkNJMldiY3NGdmw0UElCVC0xdzlucHJJTzBMbVBYUDBhaExqZk5ndkc0OW9LcjhYTVJhZVVkT1R6TGc?oc=5",
-      "published_at": "2026-11-25T03:00:00+00:00"
+      "source": "0223.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXVfd3Jhc1RXcnQ1OVlsdGJ5YW9OV2RaVE52MUZxUlcwNWFRQUNvYkJOVkppMmJlU2FZT2dPeU03bXI4MmJDMUxQZVhWQ09sOWV4aWdsbHVBUWlpWTRPTlBkZmpuUENWNnU4NVRwZW1xcHZHb09uc01DQWpmWTVpVDdGSHFJZ0ROZFlZNWMyYmJzcGFiMi1aR3pybndsRDYyMldBcUg2cEREOVFn?oc=5",
+      "published_at": "2026-11-25T14:22:00+00:00"
     },
     {
       "id": "db5e766a9dbdcd",
@@ -614,22 +614,22 @@
       "published_at": "2026-11-11T11:58:33+00:00"
     },
     {
-      "id": "c242560ff5aaef",
-      "title": "La nueva geografía de los negocios: inversiones privadas y competitividad en la logística portuaria argentina",
-      "summary": "La nueva geografía de los negocios: inversiones privadas y competitividad en la logística portuaria argentina El Observador Argentina",
+      "id": "c0661fcfcc9679",
+      "title": "Transporte de cargas: el peaje se extenderá a ejes clave hacia puertos y fronteras",
+      "summary": "Transporte de cargas: el peaje se extenderá a ejes clave hacia puertos y fronteras Infobae",
       "category": "Logística y puertos",
-      "source": "El Observador Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYkVIX2FzS3BJWVlvbHVSMlI2c3FiUDk3b2FINndfcUQwZHZXQjNicWIwU05HTkZQYVdtbGlYVEtxbGNFZXVzdm5aeFBMQjh4cEs2V0lzc2o4NVkzZjNZaDdMSE12WGlDQm1jWWxNdjJNOXZEYVNoRDJ3aTRZQ1Y5Xzk0bXJZSkJCVTNZbUk1cV9rNzBZNDdUaG90bS1IbkZCSnViOGJwVFpZSVdqTW1SbGVFNXo4ekEzUHVocjFfNkNoLWk1UHYwOTF6cm1ib3RheElTemEzRnYyMVVUVkNaYjhBclFoVDFjR05Gdmp2b03SAfYBQVVfeXFMTzFBMGJLRTBvc1JYN0ozUDhLb3RIU3dmSTNScm1Nd3dtWVNRamI2RGQ1cFlnT0xaNW1wRU9CWUJNcDlqcnJaQzhhVkx0M0RfVk9tVkdLQ1B3eEQ0NzU3eGFpYy1FOUtPTWwzVnoydE1QMHk4QzRwZ05iX0Mwdmh1UzFheUp4YmxWdTJFNjEtZGtMOW02SGJSOFVzZFlPYlJMQWh4Q0RWQ1Q3aGJUd2dBR2FXTnFSRUFfNUZmM3phZzFhZGZqYzBRdHYzQVF3SHNvRmlMaC1tRXppSllQNC1rc3NPTTVHX3hHWkFlRmE3X2JMd05vdWNR?oc=5",
-      "published_at": "2026-11-11T21:32:29+00:00"
+      "source": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnlsX196Ylk1SlJWME5KSjJ3TWFYd2piNTFqM01hdm1LbGVKY24zdjl4V3dJOVgzd0ctZlM2SVQwZjF4NlV2SFlCMXBPRmdMenFpU2xnM3NKVXhVMWtRSFRlTjJaNjVzcTRJUjJzbWNaLWFCbkxJR05SSFNYRFhfVWpqY1BnWGRON2FtWGRPMERXWVNXN2JnMGRlUTVTSERuZW1JYS0wWF9nRXJDcV9tMXZZVC03TDVIS1FvT25jZjhud9IB3AFBVV95cUxPUUJYaXpJbi16S3BIWVpQY3pjZ0ZtVDMtb2lRaWhfZXBVX0JmUXhYMXlrRktYOUEwdFgxX3QzV2FDcmlxWFJhRUNYekpHWWE4QjVPMkxBS2lHcUlhQzlPek1DRlhwaHBnY3lQVHNlRUNSUVBhaWFramZhU2N2eEZHOHFsMjVRZFU2X2tncGR5UzRYaE45aGpDdjdTME4xNEtFZ3BfQ091UGM3UFVxVVQ2RW0waWxJc3NubWt4YUR5X0dzQ01lTDJMWXJTd0ZhNlpQRmsweV9XWHRjREQ4?oc=5",
+      "published_at": "2026-11-13T14:41:35+00:00"
     },
     {
-      "id": "7240166761c5ed",
-      "title": "Incorporan tecnología europea para neutralizar billetes y reducir riesgos en el transporte de caudales",
-      "summary": "Incorporan tecnología europea para neutralizar billetes y reducir riesgos en el transporte de caudales Economis",
+      "id": "e7615c4e903075",
+      "title": "El Volvo FH Total Safety se lanza en Argentina con nueva cabina y mayor seguridad para cargas peligrosas",
+      "summary": "El Volvo FH Total Safety se lanza en Argentina con nueva cabina y mayor seguridad para cargas peligrosas SuperTruck.com.ar",
       "category": "Técnica y equipos",
-      "source": "Economis",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFNNZXpGRzVuSTlqRVhpQjVmMHp1bWpuMTBJQmdsdTUzQVFod0xCY0pRbHI3NmtEWk5yRnlTSE9uQThxZk95bHBJX1BBcUZjY3UyMzR2NXhBWFZJejV0QVQ5X2w1ajhnV1ZKSUVwa2FFOHY3ZG91eE1qOXl6WU45WVJaUlZzVWhFbUF4bjkwMGJEYmd2LXRTM3g4ZUs?oc=5",
-      "published_at": "2026-11-25T21:16:05+00:00"
+      "source": "SuperTruck.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObk1uNEVQT0hybnMzWXJKTzNBNHlhVDF0RHh2b2p3Z1BSYkxGWmFnVHVpTHUybFNMWU9mRmF4ZE9Vc0JyTk1sQ3M3aXpWRVlSYUJUMFlYZVFIQ3hjbEF4aXUwUmNNLVgxVFRUTU82TExoSnZUcWtLSVM5WDZRZDlnNUF1Q3ZXY05ZcFFEQzdB?oc=5",
+      "published_at": "2026-11-26T17:37:38+00:00"
     },
     {
       "id": "8f5f45d011d073",
@@ -641,22 +641,22 @@
       "published_at": "2026-11-09T15:38:23+00:00"
     },
     {
-      "id": "e4e7fa61b13944",
-      "title": "Foro Nacional de Competitividad Logística 2026 selló acuerdo transversal para impulsar al sector como motor de crecimiento de Chile",
-      "summary": "Foro Nacional de Competitividad Logística 2026 selló acuerdo transversal para impulsar al sector como motor de crecimiento de Chile Portal Innova",
+      "id": "a66c42e515edb3",
+      "title": "Transporte convoca paro nacional indefinido desde el 30 de noviembre || La Cámara Nacional de Comercio advirtió que la fórmula del diésel «está mal hecha».",
+      "summary": "Transporte convoca paro nacional indefinido desde el 30 de noviembre || La Cámara Nacional de Comercio advirtió que la fórmula del diésel «está mal hecha». Prensa Mercosur",
       "category": "Región",
-      "source": "Portal Innova",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdEZwNHFJX0gxRzF3amZxOV8yRnlLdUpmcTgtNlNHMnk2YmhNMWdIeW1xeS1ZUlZReTlGbGgzS09ESmhvemo0T2ItNnNINDR3dHI2bUk3T004RklNaHFicm9Qbnk4b2RNaTYtUU9KY3dBaFdTX2FjeVJEZTJBMzZ0NElYdDJ4NXdoQjlTWVlIV2hFYXotd1JEYTdBaG52c3Jkck04bi1ma0Eya3ppRnlDU0RVY2xaWnU3dlBORU4xREp4c0JkUDNZRDUtMUo0WVpZVGNFV1ZjOTFBR0hpdTJoZUtNTGExaWNzSGR4Rg?oc=5",
-      "published_at": "2026-11-26T19:11:56+00:00"
+      "source": "Prensa Mercosur",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNjB4R2htYWlnLUlnNWhVbTZsNUl3NVJ6dzRoTTBIaWlHT21jUGt3SzJneFA1cHFCNG51dkxhQUFnUktycDFlVWtkcUowMFAyd29NR2RmZHRGZjFzU21NVDEzQXFES0pHdVY0bWZ3WUl1TGs1MXJ5RFU0UGhsTEtkUU9WUTkwU0V4U01fXzZXMUNtaEFNel9IRmNjdWNnTG5mM2FJZm1HR2hFU0NKd3k1dm1oeVQtMXFXdkY0V1ZyVVlGeXZnM3YxZndBbnl1TW5tU1dfbHV3bGNLN24tZmYwLXJSOU5IMC1maElSMlZCbzZGa2hQQk83eFZuXy1aTGJJTEk3WFBWRDkyMFd5N0I0Mk10MUdBTFE?oc=5",
+      "published_at": "2026-11-27T12:33:19+00:00"
     },
     {
-      "id": "dc7b5fb0b46f0d",
-      "title": "Violento choque frontal entre dos camiones en la Ruta 34",
-      "summary": "Violento choque frontal entre dos camiones en la Ruta 34 El Diario de Carlos Paz",
+      "id": "60c84c9bc617ab",
+      "title": "Video: un camión con la batea levantada chocó contra un puente y generó un caos",
+      "summary": "Video: un camión con la batea levantada chocó contra un puente y generó un caos Infobae",
       "category": "Ruta, salud y seguridad",
-      "source": "El Diario de Carlos Paz",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmh2QWFYN0dLZnVDYkRGUXRYTDhyWE96NzdFSlVXMTduYUVLczRhMjk4SmpOR1NqRnFjcy1PYVRpUC1MUmJfekVENXhTMW5IcFBGRnd5dzFlRU03ek1qa0I5RGozWlkxcXBYZGx6R3pIaUtidDd1Vnp0OWtQZ0s4M1V4MkdYV09BR3laMXIyd0FBc18wdkFoOGdRR2NuOUYxNU9KOFFtN1hNMmxsNE8tUHVMYUtQV2NEZW5UTERmUUNVa3ps?oc=5",
-      "published_at": "2026-11-24T20:06:55+00:00"
+      "source": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHJOclRNSC0xYmtGMWJ4TEtQYWNVaEpQai1Lb1hyaDFOV2xtemFESDBEM2VZN0dsekd5N2d4WkRPdDc0Y3pBSXBpa2dYYmg4RmVIZzNHSC1abWdiWG5Gb1VBSjkyeFFrTkdMSXhIaEpENTdmdXVRelpldnQ4UThfeExYdWhVVkNoUEpQcjY3RDlYNVYxb2JDYTMyQ2VveWR5YU40U0haZlkxbnpPcS1OeWhuczQzUmpGdWlsZktMUTXSAdsBQVVfeXFMT3FlS0kxaTlDOUlOc010RE5lSEpaTFhxVXZtUEhycWZBRDkyejdaTDRQb1h0WU5rQXNTS0FIeDI3UGRLMmJiejBZS182NDNDLXhXUC1oSkRDeUtfNVVPNS1MWnZ1VHQ4bGRYUFVWeGtFUkQ4d1pwVGh6QWlreGF4UzVRdG13YWJ2ZVRRV2NrRzFfSDlGam40cHY4Qk83TFVMWTBVdlNYam56NFR1VkNJQUJ0LURLOTZ5Qi1XUE4zbk9LYjZkUjBaVGpOZ0xCVkNaeWJ3cGktTnNWOG1z?oc=5",
+      "published_at": "2026-11-25T13:41:00+00:00"
     },
     {
       "id": "bc90004ab2e360",
@@ -668,22 +668,22 @@
       "published_at": "2026-11-10T14:29:21+00:00"
     },
     {
-      "id": "1f2dce53c6c3f7",
-      "title": "El Orient Glory cargará 18.000 toneladas de madera para India en Concepción del Uruguay",
-      "summary": "El Orient Glory cargará 18.000 toneladas de madera para India en Concepción del Uruguay Data Portuaria",
+      "id": "c242560ff5aaef",
+      "title": "La nueva geografía de los negocios: inversiones privadas y competitividad en la logística portuaria argentina",
+      "summary": "La nueva geografía de los negocios: inversiones privadas y competitividad en la logística portuaria argentina El Observador Argentina",
       "category": "Logística y puertos",
-      "source": "Data Portuaria",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObkM3RDlyVW9YSk9JQ012YnN6ZFBJMzRPQVRJN202TVBLT3lGdDg5LTZSaUdWRTFfY0c0eThTcHlSSU1sZUFrZjktVEFtZEgxUnZ5ZGFZeFVTN2R0SzVNMC1lZWJTQm1jWHJ0WnVXWUhUSThyYzl0dlA5R2Y2ZEphVnR4MWZoZ21xbUpOVjVoNUtEcUZRdVdsTERjZXpkZDFlT0hvMWhPTjl3Y0g1b3c2ajZjMnJGY1RyMG0zaDJnelQ1TG1KVzNoeHMzcmR3RVE?oc=5",
-      "published_at": "2026-11-10T20:01:16+00:00"
+      "source": "El Observador Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYkVIX2FzS3BJWVlvbHVSMlI2c3FiUDk3b2FINndfcUQwZHZXQjNicWIwU05HTkZQYVdtbGlYVEtxbGNFZXVzdm5aeFBMQjh4cEs2V0lzc2o4NVkzZjNZaDdMSE12WGlDQm1jWWxNdjJNOXZEYVNoRDJ3aTRZQ1Y5Xzk0bXJZSkJCVTNZbUk1cV9rNzBZNDdUaG90bS1IbkZCSnViOGJwVFpZSVdqTW1SbGVFNXo4ekEzUHVocjFfNkNoLWk1UHYwOTF6cm1ib3RheElTemEzRnYyMVVUVkNaYjhBclFoVDFjR05Gdmp2b03SAfYBQVVfeXFMTzFBMGJLRTBvc1JYN0ozUDhLb3RIU3dmSTNScm1Nd3dtWVNRamI2RGQ1cFlnT0xaNW1wRU9CWUJNcDlqcnJaQzhhVkx0M0RfVk9tVkdLQ1B3eEQ0NzU3eGFpYy1FOUtPTWwzVnoydE1QMHk4QzRwZ05iX0Mwdmh1UzFheUp4YmxWdTJFNjEtZGtMOW02SGJSOFVzZFlPYlJMQWh4Q0RWQ1Q3aGJUd2dBR2FXTnFSRUFfNUZmM3phZzFhZGZqYzBRdHYzQVF3SHNvRmlMaC1tRXppSllQNC1rc3NPTTVHX3hHWkFlRmE3X2JMd05vdWNR?oc=5",
+      "published_at": "2026-11-11T21:32:29+00:00"
     },
     {
-      "id": "8bcadb6c34fc91",
-      "title": "\"En nuestras rutas ya no se rompen los neumáticos, se rompen los ejes de los camiones\"",
-      "summary": "\"En nuestras rutas ya no se rompen los neumáticos, se rompen los ejes de los camiones\" Urgente24",
+      "id": "f13bc49ca6463c",
+      "title": "Falta de combustible y camiones en mal estado afectan recolección de basura en Asunción",
+      "summary": "Falta de combustible y camiones en mal estado afectan recolección de basura en Asunción ADN Paraguayo",
       "category": "Técnica y equipos",
-      "source": "Urgente24",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSnJxWjVLUUVadXJCemJSYXlSUElRaWJZTUpCdC1RdDB5TDRlVDBLYzJ1ZWRPZVpJLUZIS2Zod0sxRm91UEVEbWplQllnbFEtRnEzbTROVTF0V0EtRXVhUkFqQXZJUUI1Zm5mN2JKaXZScERrS051eUgxamgtNF9vMi1TY0hwR1V3T28wN3RiTjNyQnZmcm95a0dFVVZEOHcyWDVLWDhoOVpFelJFZ2JQOW5KdkZEVnRx0gG-AUFVX3lxTE1YUk1ZaFcyaVV3UDRseFYxU2FCWldSTm1fVzRZMm1YVmlDUG9yWWR3Z0JsTFhXWWFoVkNsNXVQXzZmaGVvV2JRV0o3dDdUSE9jMy1QRTJibGY5RmRVVnE4R3Q0ZjZYMkp0R0VxSk83SWtxdW1kZUNkZG1KXzRrUm95ZmtDcTYyd1BUT3p2aHNqU2JvRzJ0dUI0cVdWT1hQMEZrNFp4WGJ0djlBWmZwNjNLYnpGYVBnMmNIYjYyU1E?oc=5",
-      "published_at": "2026-11-25T03:00:09+00:00"
+      "source": "ADN Paraguayo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzVHOXFjRmRTU3FQMmRlNzVfVXpldHUzRzVoc1Mwejk2dlhXSGJjTTJ6TjUtZ1ktYmVjajViWnVHejZUdV91WmMxdnZFLXM4XzJFRV9pNHotM0twQUFPNUhHZUt1VjlaMFhyTmt3NHVienB6MEo1VHZEZ3BlQks4cUE2NmUyTnhlazA2RkJGaG5KUEhESmpMMlVUaURRZE4zWFV2MFVCRWx1c1F0LUFQRWNaVVRSVk9UTWc?oc=5",
+      "published_at": "2026-11-26T15:25:59+00:00"
     },
     {
       "id": "f74efb47ad89e6",
@@ -695,22 +695,22 @@
       "published_at": "2026-11-07T14:29:57+00:00"
     },
     {
-      "id": "b7c644e4e4d4e1",
-      "title": "24 vehículos, 2.700 m² y más de 100 operaciones: el desembarco chino que sacude el agro argentino",
-      "summary": "24 vehículos, 2.700 m² y más de 100 operaciones: el desembarco chino que sacude el agro argentino Transporte Mundial",
+      "id": "7d6d7a0ecf5447",
+      "title": "Volvo Trucks Argentina participó de Fenatran 2026",
+      "summary": "Volvo Trucks Argentina participó de Fenatran 2026 autotest.com.ar",
       "category": "Región",
-      "source": "Transporte Mundial",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZkFIbkxESDRzcXBUb1l6UGEycVRZWTBhX1VZd2p3MEJwczEyM21pRFlmZmJxZVh6QjRtUzlDMmk3SUtuMFlsaXExVVlDMmdEaFdBbzVEdk9rbnA2T2FjYTItR0NjUTRxNXVaMzRLY3NtcXozUS1LLWN0SlJFYk94ZkJtQWltV3JsVURNMW5ZMlFQbTlsQmRteUtGQkYybEI0dGRXeGVSVVhqOWZtRkIxVjhMb3hQZUg4SEVtWTZTRGVQd0FhYUpvMzc1NFNLY29WZXRtUVRR?oc=5",
-      "published_at": "2026-11-26T11:03:00+00:00"
+      "source": "autotest.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81MFFiV3Q2RUFhOG1YRm9qN0NqbDlTelRGeURuNzVmSDJuTGYxeHJwMzEyWW9ZbVh0eUViYkpWMWNMWUNqR0hvRnE1cnRsQnZoRmpvemhNSXhGZjNDWDl0Q0tlN0d5Q21oUWVQem9KQ2hLMkRIdG1ER29NdXZLUQ?oc=5",
+      "published_at": "2026-11-27T10:40:44+00:00"
     },
     {
-      "id": "b78dbdc2751ba0",
-      "title": "Corredor Bioceánico: sindicatos advierten por la falta de descanso, seguridad e infraestructura para los camioneros",
-      "summary": "Corredor Bioceánico: sindicatos advierten por la falta de descanso, seguridad e infraestructura para los camioneros Latam Gremial",
+      "id": "2d060e5e839874",
+      "title": "El camionero que chocó contra el puente de Pigüé explicó que \"fue un descuido\"",
+      "summary": "El camionero que chocó contra el puente de Pigüé explicó que \"fue un descuido\" La Brújula 24",
       "category": "Ruta, salud y seguridad",
-      "source": "Latam Gremial",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbDZEN1praXF0N1luMGJzejFsRkZvb3o0SkFPczhjcUptZThKYWgxYThMLWktc0JweWtSa0U1VGhvMWVTYzMwZ1JhZjQ0SkNjQ0NMUlFLZ1pKYk5jdUI5RXowOWp0M1Zla1dhZExuNnFIZmEzSzAxZjZaSzRLT2FSVzBhUV9hY2VWX0hsOXYweFBKS0wyd0p0STBXS1RLOFFFWHk0YjNhclFpZ1VReldXeGNOWE03Wm9iOUh3UERtT0hKbklmRmdleGs5cGJhelB5VzBlM0FB?oc=5",
-      "published_at": "2026-11-24T18:16:55+00:00"
+      "source": "La Brújula 24",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUUk4ZjFsVHJobTVwOFRMQ3ktVko1NE8xaWhlNHQxNFZxR0FMWGdCVnFHVVFyaEFhR0FUYk45Rm1yRWZSWXdjdXdwNjZKckt5OHhXVzhjdTBkemZERVBJM2pzWEx1UXh5WEZ5bmN0M1pjZ0JWZjhyMlZkdjdlLWxxc0dSa3VRNUliRnlNSEdsU1d2eUR0eU84LWRMUVB0c0pDMlhnZldfR0lCNlhMQUgtblhDNHRYeEFoNHdZQ0MweC1CcTJTdFpZUHp3?oc=5",
+      "published_at": "2026-11-25T12:23:26+00:00"
     },
     {
       "id": "d6dbb7ae998793",
@@ -723,6 +723,146 @@
     }
   ],
   "photo_items": [
+    {
+      "id": "https://cargapesada.com.br/com-o-super-11-litros-scania-conquista-o-tricampeonato-do-truck-of-the-year-latin-america/?utm_source=rss&utm_medium=rss&utm_campaign=com-o-super-11-litros-scania-conquista-o-tricampeonato-do-truck-of-the-year-latin-america",
+      "title": "Com o Super 11 litros, Scania conquista o tricampeonato do Truck of the Year Latin America",
+      "summary": "Caminhão lançado na Fenatran 2026 venceu outros cinco finalistas na edição 2027 da premiação, que reconhece avanços em eficiência energética, tecnologia, segurança e conforto Fonte: Assessoria de Imprensa A Scania é a campeã do prêmio ‘Truck of the Year Latin ",
+      "category": "Región",
+      "source": "Carga Pesada",
+      "url": "https://cargapesada.com.br/com-o-super-11-litros-scania-conquista-o-tricampeonato-do-truck-of-the-year-latin-america/?utm_source=rss&utm_medium=rss&utm_campaign=com-o-super-11-litros-scania-conquista-o-tricampeonato-do-truck-of-the-year-latin-america",
+      "published_at": "2026-11-30T22:24:17+00:00",
+      "country": "brasil",
+      "language": "pt",
+      "image": "https://cargapesada.com.br/wp-content/uploads/2026/11/scania-super.jpg",
+      "image_credit": "Carga Pesada",
+      "image_source_url": "https://cargapesada.com.br/com-o-super-11-litros-scania-conquista-o-tricampeonato-do-truck-of-the-year-latin-america/?utm_source=rss&utm_medium=rss&utm_campaign=com-o-super-11-litros-scania-conquista-o-tricampeonato-do-truck-of-the-year-latin-america"
+    },
+    {
+      "id": "https://transportemoderno.com.br/2026/11/30/pontualidade-do-transporte-maritimo-atinge-pior-nivel-em-quatro-anos/",
+      "title": "Pontualidade do transporte marítimo atinge pior nível em quatro anos",
+      "summary": "Apenas 46,6% das chegadas de navios ocorreram no prazo em outubro; Maersk lidera ranking global de pontualidade O post Pontualidade do transporte marítimo atinge pior nível em quatro anos apareceu primeiro em Transporte Moderno .",
+      "category": "Región",
+      "source": "Transporte Moderno",
+      "url": "https://transportemoderno.com.br/2026/11/30/pontualidade-do-transporte-maritimo-atinge-pior-nivel-em-quatro-anos/",
+      "published_at": "2026-11-30T19:40:42+00:00",
+      "country": "brasil",
+      "language": "pt",
+      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/Sunset-Harbor-Terminal-at-Dusk.jpg",
+      "image_credit": "Transporte Moderno",
+      "image_source_url": "https://transportemoderno.com.br/2026/11/30/pontualidade-do-transporte-maritimo-atinge-pior-nivel-em-quatro-anos/"
+    },
+    {
+      "id": "https://transportemoderno.com.br/2026/11/30/cbs-de-113-pode-pressionar-fretes-e-investimentos-em-2027/",
+      "title": "CBS de 11,3% pode pressionar fretes e investimentos em 2027",
+      "summary": "Fetcesp alerta para os impactos da reforma tributária sobre as transportadoras, especialmente aquelas com maior participação da mão de obra nos custos operacionais O post CBS de 11,3% pode pressionar fretes e investimentos em 2027 apareceu primeiro em Transpor",
+      "category": "Región",
+      "source": "Transporte Moderno",
+      "url": "https://transportemoderno.com.br/2026/11/30/cbs-de-113-pode-pressionar-fretes-e-investimentos-em-2027/",
+      "published_at": "2026-11-30T18:29:18+00:00",
+      "country": "brasil",
+      "language": "pt",
+      "image": "https://storage.transportemoderno.com.br/uploads/2022/06/caminhao-espelho-logistico.jpeg",
+      "image_credit": "Transporte Moderno",
+      "image_source_url": "https://transportemoderno.com.br/2026/11/30/cbs-de-113-pode-pressionar-fretes-e-investimentos-em-2027/"
+    },
+    {
+      "id": "https://transportemoderno.com.br/2026/11/30/alstom-e-senai-oferecem-curso-gratuito-para-formar-eletricistas-ferroviarios/",
+      "title": "Alstom e Senai oferecem curso gratuito para formar eletricistas ferroviários",
+      "summary": "Programa terá 40 vagas em São Paulo, com inscrições até 18 de dezembro. Participantes também poderão concorrer a vagas na fabricante para atuar na implantação de sistema de sinalização nas linhas 8 e 9 O post Alstom e Senai oferecem curso gratuito para formar ",
+      "category": "Región",
+      "source": "Transporte Moderno",
+      "url": "https://transportemoderno.com.br/2026/11/30/alstom-e-senai-oferecem-curso-gratuito-para-formar-eletricistas-ferroviarios/",
+      "published_at": "2026-11-30T18:21:58+00:00",
+      "country": "brasil",
+      "language": "pt",
+      "image": "https://storage.transportemoderno.com.br/uploads/2026/04/como-se-constroi-uma-ferrovia-quem-faz-engenharia.jpg",
+      "image_credit": "Transporte Moderno",
+      "image_source_url": "https://transportemoderno.com.br/2026/11/30/alstom-e-senai-oferecem-curso-gratuito-para-formar-eletricistas-ferroviarios/"
+    },
+    {
+      "id": "https://transportemoderno.com.br/2026/11/30/caminhoes-de-autonomos-sao-quase-15-anos-mais-velhos-que-os-das-transportadoras/",
+      "title": "Caminhões de autônomos são quase 15 anos mais velhos que os das transportadoras",
+      "summary": "Baixa rentabilidade dos fretes e dificuldade de acesso ao crédito limitam a renovação da frota, apesar dos incentivos do Move Brasil O post Caminhões de autônomos são quase 15 anos mais velhos que os das transportadoras apareceu primeiro em Transporte Moderno ",
+      "category": "Región",
+      "source": "Transporte Moderno",
+      "url": "https://transportemoderno.com.br/2026/11/30/caminhoes-de-autonomos-sao-quase-15-anos-mais-velhos-que-os-das-transportadoras/",
+      "published_at": "2026-11-30T18:14:49+00:00",
+      "country": "brasil",
+      "language": "pt",
+      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/Contrasting-Trucks-at-Sunset.jpg",
+      "image_credit": "Transporte Moderno",
+      "image_source_url": "https://transportemoderno.com.br/2026/11/30/caminhoes-de-autonomos-sao-quase-15-anos-mais-velhos-que-os-das-transportadoras/"
+    },
+    {
+      "id": "https://transportemoderno.com.br/2026/11/30/porto-na-amazonia-investe-r-30-milhoes-em-usina-de-gas/",
+      "title": "Porto na Amazônia investe R$ 30 milhões em usina de gás",
+      "summary": "Super Terminais estima reduzir emissões anuais de CO₂ em 17 mil toneladas e recebe certificação máxima em descarbonização O post Porto na Amazônia investe R$ 30 milhões em usina de gás apareceu primeiro em Transporte Moderno .",
+      "category": "Región",
+      "source": "Transporte Moderno",
+      "url": "https://transportemoderno.com.br/2026/11/30/porto-na-amazonia-investe-r-30-milhoes-em-usina-de-gas/",
+      "published_at": "2026-11-30T16:54:11+00:00",
+      "country": "brasil",
+      "language": "pt",
+      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/super-terminais-manaus.jpg",
+      "image_credit": "Transporte Moderno",
+      "image_source_url": "https://transportemoderno.com.br/2026/11/30/porto-na-amazonia-investe-r-30-milhoes-em-usina-de-gas/"
+    },
+    {
+      "id": "https://transportemoderno.com.br/2026/11/30/transporte-concentra-918-das-emissoes-dos-operadores-logisticos/",
+      "title": "Transporte concentra 91,8% das emissões dos operadores logísticos",
+      "summary": "Estudo da Abol aponta que diesel e veículos pesados concentram emissões, enquanto custos e infraestrutura limitam a transição energética O post Transporte concentra 91,8% das emissões dos operadores logísticos apareceu primeiro em Transporte Moderno .",
+      "category": "Región",
+      "source": "Transporte Moderno",
+      "url": "https://transportemoderno.com.br/2026/11/30/transporte-concentra-918-das-emissoes-dos-operadores-logisticos/",
+      "published_at": "2026-11-30T16:38:39+00:00",
+      "country": "brasil",
+      "language": "pt",
+      "image": "https://storage.transportemoderno.com.br/uploads/2026/08/caminhao_rodovia_sp_entardecer.jpeg",
+      "image_credit": "Transporte Moderno",
+      "image_source_url": "https://transportemoderno.com.br/2026/11/30/transporte-concentra-918-das-emissoes-dos-operadores-logisticos/"
+    },
+    {
+      "id": "https://transportemoderno.com.br/2026/11/30/fernando-herrera-neto-assume-presidencia-da-sae-brasil-em-janeiro/",
+      "title": "Fernando Herrera Neto assume presidência da SAE Brasil em janeiro",
+      "summary": "Engenheiro com experiência no setor de autopeças comandará a associação no biênio 2027-2028 O post Fernando Herrera Neto assume presidência da SAE Brasil em janeiro apareceu primeiro em Transporte Moderno .",
+      "category": "Región",
+      "source": "Transporte Moderno",
+      "url": "https://transportemoderno.com.br/2026/11/30/fernando-herrera-neto-assume-presidencia-da-sae-brasil-em-janeiro/",
+      "published_at": "2026-11-30T16:30:19+00:00",
+      "country": "brasil",
+      "language": "pt",
+      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/sae.jpg",
+      "image_credit": "Transporte Moderno",
+      "image_source_url": "https://transportemoderno.com.br/2026/11/30/fernando-herrera-neto-assume-presidencia-da-sae-brasil-em-janeiro/"
+    },
+    {
+      "id": "https://transportemoderno.com.br/2026/11/30/logistica-chinesa-movimenta-o-equivalente-a-20-pibs-do-brasil/",
+      "title": "Logística chinesa movimenta o equivalente a 20 PIBs do Brasil",
+      "summary": "Valor dos bens movimentados chega a US$ 46,6 trilhões em dez meses; integração entre modais e digitalização ganham espaço nas operações O post Logística chinesa movimenta o equivalente a 20 PIBs do Brasil apareceu primeiro em Transporte Moderno .",
+      "category": "Región",
+      "source": "Transporte Moderno",
+      "url": "https://transportemoderno.com.br/2026/11/30/logistica-chinesa-movimenta-o-equivalente-a-20-pibs-do-brasil/",
+      "published_at": "2026-11-30T16:22:44+00:00",
+      "country": "brasil",
+      "language": "pt",
+      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/Golden-Hour-Global-Logistics-Port.jpg",
+      "image_credit": "Transporte Moderno",
+      "image_source_url": "https://transportemoderno.com.br/2026/11/30/logistica-chinesa-movimenta-o-equivalente-a-20-pibs-do-brasil/"
+    },
+    {
+      "id": "https://www.camionesybuses.com.ar/pesados-central-abre-las-puertas-de-su-nueva-sucursal-en-la-plata-y-refuerza-la-red-de-volkswagen-camiones-y-buses-202618486/",
+      "title": "Pesados Central abre las puertas de su nueva sucursal en La Plata y refuerza la red de Volkswagen Camiones y Buses",
+      "summary": "Volkswagen Camiones y Buses sumó un nuevo punto de atención en la provincia de Buenos Aires con la inauguración de la sucursal de Pesados Central S.A. en La Plata. El local, ubicado en la rotonda de Lisandro Olmos (avenida 44... La entrada Pesados Central abre",
+      "category": "Camiones y mercado",
+      "source": "Camiones y Buses",
+      "url": "https://www.camionesybuses.com.ar/pesados-central-abre-las-puertas-de-su-nueva-sucursal-en-la-plata-y-refuerza-la-red-de-volkswagen-camiones-y-buses-202618486/",
+      "published_at": "2026-11-30T11:00:51+00:00",
+      "country": "argentina",
+      "language": "es",
+      "image": "https://www.camionesybuses.com.ar/wp-content/uploads/2026/11/camiones-vw.jpg",
+      "image_credit": "Camiones y Buses",
+      "image_source_url": "https://www.camionesybuses.com.ar/pesados-central-abre-las-puertas-de-su-nueva-sucursal-en-la-plata-y-refuerza-la-red-de-volkswagen-camiones-y-buses-202618486/"
+    },
     {
       "id": "https://transportemoderno.com.br/2026/11/27/porto-de-itaguai-recebe-4-mil-veiculos-da-chinesa-gac-motors/",
       "title": "Porto de Itaguaí recebe 4 mil veículos da chinesa GAC Motors",
@@ -764,20 +904,6 @@
       "image": "https://storage.transportemoderno.com.br/uploads/2026/11/DivulgacaoAzul_Airbus-A320_1-scaled.jpg",
       "image_credit": "Transporte Moderno",
       "image_source_url": "https://transportemoderno.com.br/2026/11/27/azul-transporta-271-milhoes-de-passageiros-em-outubro-e-bate-recorde-para-o-mes/"
-    },
-    {
-      "id": "https://transportemoderno.com.br/2026/11/27/antt-preve-r-100-bilhoes-em-investimentos-em-rodovias-e-ferrovias-nos-proximos-quatro-anos/",
-      "title": "ANTT prevê R$ 100 bilhões em investimentos em rodovias e ferrovias nos próximos quatro anos",
-      "summary": "Montante corresponde a cerca de um quarto dos R$ 400 bilhões em investimentos contratados no setor; expansão da Transnordestina e avanço da FICO estão entre os projetos ferroviários destacados O post ANTT prevê R$ 100 bilhões em investimentos em rodovias e fer",
-      "category": "Región",
-      "source": "Transporte Moderno",
-      "url": "https://transportemoderno.com.br/2026/11/27/antt-preve-r-100-bilhoes-em-investimentos-em-rodovias-e-ferrovias-nos-proximos-quatro-anos/",
-      "published_at": "2026-11-27T15:20:34+00:00",
-      "country": "brasil",
-      "language": "pt",
-      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/Sunset-Highway-and-Freight-Train-1.jpg",
-      "image_credit": "Transporte Moderno",
-      "image_source_url": "https://transportemoderno.com.br/2026/11/27/antt-preve-r-100-bilhoes-em-investimentos-em-rodovias-e-ferrovias-nos-proximos-quatro-anos/"
     },
     {
       "id": "https://transportemoderno.com.br/2026/11/27/comercio-maritimo-mundial-deve-ficar-estagnado-em-2026-preve-onu/",
@@ -1268,144 +1394,18 @@
       "image": "https://storage.transportemoderno.com.br/uploads/2026/06/Azul-transmitira-jogos-ao-vivo-durante-os-voos-da-companhia-.jpg",
       "image_credit": "Transporte Moderno",
       "image_source_url": "https://transportemoderno.com.br/2026/11/24/voos-internacionais-impulsionam-aviacao-brasileira-mas-mercado-domestico-recua/"
-    },
-    {
-      "id": "https://transportemoderno.com.br/2026/11/24/transporte-aereo-de-cargas-movimenta-443-mil-toneladas-em-outubro-gollog-lidera-mercado-domestico/",
-      "title": "Transporte aéreo de cargas movimenta 44,3 mil toneladas em outubro; Gollog lidera mercado doméstico",
-      "summary": "Braço logístico da Gol responde por 38,6% da carga transportada no país; no acumulado de 12 meses, mercado registra crescimento de 3,8%, para 519,2 mil toneladas O post Transporte aéreo de cargas movimenta 44,3 mil toneladas em outubro; Gollog lidera mercado d",
-      "category": "Región",
-      "source": "Transporte Moderno",
-      "url": "https://transportemoderno.com.br/2026/11/24/transporte-aereo-de-cargas-movimenta-443-mil-toneladas-em-outubro-gollog-lidera-mercado-domestico/",
-      "published_at": "2026-11-24T13:30:00+00:00",
-      "country": "brasil",
-      "language": "pt",
-      "image": "https://storage.transportemoderno.com.br/uploads/2026/03/gol.jpg",
-      "image_credit": "Transporte Moderno",
-      "image_source_url": "https://transportemoderno.com.br/2026/11/24/transporte-aereo-de-cargas-movimenta-443-mil-toneladas-em-outubro-gollog-lidera-mercado-domestico/"
-    },
-    {
-      "id": "https://transportemoderno.com.br/2026/11/24/sao-paulo-preve-investir-r-25-bilhoes-na-modernizacao-de-14-travessias-aquaviarias/",
-      "title": "São Paulo prevê investir R$ 2,5 bilhões na modernização de 14 travessias aquaviárias",
-      "summary": "PPP prevê a aquisição de 45 embarcações, sendo 41 elétricas, e a redução de até 18 mil toneladas anuais de CO₂ nas operações litorâneas O post São Paulo prevê investir R$ 2,5 bilhões na modernização de 14 travessias aquaviárias apareceu primeiro em Transporte ",
-      "category": "Región",
-      "source": "Transporte Moderno",
-      "url": "https://transportemoderno.com.br/2026/11/24/sao-paulo-preve-investir-r-25-bilhoes-na-modernizacao-de-14-travessias-aquaviarias/",
-      "published_at": "2026-11-24T12:36:00+00:00",
-      "country": "brasil",
-      "language": "pt",
-      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/Golden-Hour-Ferry-Cruise.jpg",
-      "image_credit": "Transporte Moderno",
-      "image_source_url": "https://transportemoderno.com.br/2026/11/24/sao-paulo-preve-investir-r-25-bilhoes-na-modernizacao-de-14-travessias-aquaviarias/"
-    },
-    {
-      "id": "https://transportemoderno.com.br/2026/11/24/integracao-ferroviaria-no-porto-de-santos-vence-premio-do-bndes/",
-      "title": "Integração ferroviária no Porto de Santos vence prêmio do BNDES",
-      "summary": "Estudo propõe melhorias no transporte de contêineres e supera 63 trabalhos sobre desafios da infraestrutura ferroviária brasileira O post Integração ferroviária no Porto de Santos vence prêmio do BNDES apareceu primeiro em Transporte Moderno .",
-      "category": "Región",
-      "source": "Transporte Moderno",
-      "url": "https://transportemoderno.com.br/2026/11/24/integracao-ferroviaria-no-porto-de-santos-vence-premio-do-bndes/",
-      "published_at": "2026-11-24T12:16:00+00:00",
-      "country": "brasil",
-      "language": "pt",
-      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/BNDES-premio-ferrovias.jpeg",
-      "image_credit": "Transporte Moderno",
-      "image_source_url": "https://transportemoderno.com.br/2026/11/24/integracao-ferroviaria-no-porto-de-santos-vence-premio-do-bndes/"
-    },
-    {
-      "id": "https://transportemoderno.com.br/2026/11/24/tcu-destrava-obras-da-transnordestina-para-ligacao-com-suape/",
-      "title": "TCU destrava obras da Transnordestina para ligação com Suape",
-      "summary": "Autorização permite retomar implantação do ramal pernambucano, considerado estratégico para ampliar o escoamento de cargas pelo Nordeste O post TCU destrava obras da Transnordestina para ligação com Suape apareceu primeiro em Transporte Moderno .",
-      "category": "Región",
-      "source": "Transporte Moderno",
-      "url": "https://transportemoderno.com.br/2026/11/24/tcu-destrava-obras-da-transnordestina-para-ligacao-com-suape/",
-      "published_at": "2026-11-24T12:10:00+00:00",
-      "country": "brasil",
-      "language": "pt",
-      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/trans.jpeg",
-      "image_credit": "Transporte Moderno",
-      "image_source_url": "https://transportemoderno.com.br/2026/11/24/tcu-destrava-obras-da-transnordestina-para-ligacao-com-suape/"
-    },
-    {
-      "id": "https://transportemoderno.com.br/2026/11/24/dhl-aposta-em-robos-e-26-mil-temporarios-para-enfrentar-pico-de-entregas/",
-      "title": "DHL aposta em robôs e 2,6 mil temporários para enfrentar pico de entregas",
-      "summary": "Operadora prevê movimentar 37 milhões de itens na Black Friday e no Natal e amplia em 67% sua área de armazenagem na rede de fulfillment O post DHL aposta em robôs e 2,6 mil temporários para enfrentar pico de entregas apareceu primeiro em Transporte Moderno .",
-      "category": "Región",
-      "source": "Transporte Moderno",
-      "url": "https://transportemoderno.com.br/2026/11/24/dhl-aposta-em-robos-e-26-mil-temporarios-para-enfrentar-pico-de-entregas/",
-      "published_at": "2026-11-24T12:05:00+00:00",
-      "country": "brasil",
-      "language": "pt",
-      "image": "https://storage.transportemoderno.com.br/uploads/2025/05/unnamed-2025-05-07T140143.803.jpg",
-      "image_credit": "Transporte Moderno",
-      "image_source_url": "https://transportemoderno.com.br/2026/11/24/dhl-aposta-em-robos-e-26-mil-temporarios-para-enfrentar-pico-de-entregas/"
-    },
-    {
-      "id": "https://transportemoderno.com.br/2026/11/24/ford-mobiliza-24-mil-concessionarias-e-arrecada-185-mil-toneladas-de-alimentos/",
-      "title": "Ford mobiliza 2,4 mil concessionárias e arrecada 1,85 mil toneladas de alimentos",
-      "summary": "Campanha realizada em 39 países mais que dobra resultado de 2025; Brasil ocupa segunda posição mundial em volume arrecadado O post Ford mobiliza 2,4 mil concessionárias e arrecada 1,85 mil toneladas de alimentos apareceu primeiro em Transporte Moderno .",
-      "category": "Región",
-      "source": "Transporte Moderno",
-      "url": "https://transportemoderno.com.br/2026/11/24/ford-mobiliza-24-mil-concessionarias-e-arrecada-185-mil-toneladas-de-alimentos/",
-      "published_at": "2026-11-24T12:05:00+00:00",
-      "country": "brasil",
-      "language": "pt",
-      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/ford.jpeg",
-      "image_credit": "Transporte Moderno",
-      "image_source_url": "https://transportemoderno.com.br/2026/11/24/ford-mobiliza-24-mil-concessionarias-e-arrecada-185-mil-toneladas-de-alimentos/"
-    },
-    {
-      "id": "https://transportemoderno.com.br/2026/11/24/pedagio-free-flow-o-que-acontece-com-quem-nao-pagou/",
-      "title": "Pedágio free flow: o que acontece com quem não pagou?",
-      "summary": "Com fim do prazo de regularização, motoristas devem ficar atentos às regras para evitar multa e pontos na CNH O post Pedágio free flow: o que acontece com quem não pagou? apareceu primeiro em Transporte Moderno .",
-      "category": "Región",
-      "source": "Transporte Moderno",
-      "url": "https://transportemoderno.com.br/2026/11/24/pedagio-free-flow-o-que-acontece-com-quem-nao-pagou/",
-      "published_at": "2026-11-24T12:05:00+00:00",
-      "country": "brasil",
-      "language": "pt",
-      "image": "https://storage.transportemoderno.com.br/uploads/2026/05/freeflow.jpeg",
-      "image_credit": "Transporte Moderno",
-      "image_source_url": "https://transportemoderno.com.br/2026/11/24/pedagio-free-flow-o-que-acontece-com-quem-nao-pagou/"
-    },
-    {
-      "id": "https://www.camionesybuses.com.ar/vamos-por-mas-mercedes-benz-ya-prepara-la-tercera-edicion-de-su-concurso-de-conductores-202618458/",
-      "title": "«Vamos por más»: Mercedes-Benz ya prepara la tercera edición de su Concurso de Conductores",
-      "summary": "En el marco de la gran final del Concurso Nacional de Conductores 2026, que se llevó a cabo en el Autódromo de La Plata, dialogamos en exclusiva con Paula Díaz, gerenta de Servicios al Cliente y Conectividad de Mercedes-Benz Camiones... La entrada «Vamos por m",
-      "category": "Camiones y mercado",
-      "source": "Camiones y Buses",
-      "url": "https://www.camionesybuses.com.ar/vamos-por-mas-mercedes-benz-ya-prepara-la-tercera-edicion-de-su-concurso-de-conductores-202618458/",
-      "published_at": "2026-11-24T11:00:07+00:00",
-      "country": "argentina",
-      "language": "es",
-      "image": "https://www.camionesybuses.com.ar/wp-content/uploads/2026/11/paula-diaz.jpg",
-      "image_credit": "Camiones y Buses",
-      "image_source_url": "https://www.camionesybuses.com.ar/vamos-por-mas-mercedes-benz-ya-prepara-la-tercera-edicion-de-su-concurso-de-conductores-202618458/"
-    },
-    {
-      "id": "https://transportemoderno.com.br/2026/11/23/scania-preve-crescer-20-e-revela-planos-para-2027/",
-      "title": "Scania prevê crescer 20% e revela planos para 2027",
-      "summary": "Em entrevista ao Videocast Transporte Moderno, executivo aborda recuperação de mercado, concorrência chinesa e perspectivas para caminhões elétricos O post Scania prevê crescer 20% e revela planos para 2027 apareceu primeiro em Transporte Moderno .",
-      "category": "Región",
-      "source": "Transporte Moderno",
-      "url": "https://transportemoderno.com.br/2026/11/23/scania-preve-crescer-20-e-revela-planos-para-2027/",
-      "published_at": "2026-11-23T22:58:13+00:00",
-      "country": "brasil",
-      "language": "pt",
-      "image": "https://storage.transportemoderno.com.br/uploads/2026/11/scania.jpg",
-      "image_credit": "Transporte Moderno",
-      "image_source_url": "https://transportemoderno.com.br/2026/11/23/scania-preve-crescer-20-e-revela-planos-para-2027/"
     }
   ],
   "health": {
     "photos": {
       "status": "ok",
-      "checked_at": "2026-11-30T08:35:51.098844+00:00",
+      "checked_at": "2026-12-01T02:23:56.068612+00:00",
       "successful_sources": 4,
       "total_sources": 4,
       "failures": [],
-      "current_candidates": 17,
+      "current_candidates": 18,
       "retained_items": 48,
-      "latest_published_at": "2026-11-27T16:17:04+00:00"
+      "latest_published_at": "2026-11-30T22:24:17+00:00"
     },
     "status": "ok",
     "source": "google-news",
@@ -1421,7 +1421,7 @@
     "successful_queries": 14,
     "total_queries": 14,
     "failed_queries": [],
-    "new_candidates": 151,
+    "new_candidates": 146,
     "published_items": 80
   }
 }
