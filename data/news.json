@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:10:21.905945+00:00",
+  "updated_at": "2026-12-26T23:43:20.208571+00:00",
   "items": [
     {
       "id": "0ecc7684bb7f3b",
@@ -1398,21 +1398,12 @@
   ],
   "health": {
     "photos": {
-      "status": "partial",
-      "checked_at": "2026-12-26T20:10:14.451076+00:00",
-      "successful_sources": 2,
+      "status": "ok",
+      "checked_at": "2026-12-26T23:43:15.306216+00:00",
+      "successful_sources": 4,
       "total_sources": 4,
-      "failures": [
-        {
-          "source": "Camiones y Buses",
-          "error": "Camiones y Buses: HTTP Error 415: Unsupported Media Type"
-        },
-        {
-          "source": "ARLOG",
-          "error": "ARLOG: HTTP Error 415: Unsupported Media Type"
-        }
-      ],
-      "current_candidates": 13,
+      "failures": [],
+      "current_candidates": 18,
       "retained_items": 48,
       "latest_published_at": "2026-12-24T08:43:46+00:00"
     },
@@ -1430,7 +1421,7 @@
     "successful_queries": 14,
     "total_queries": 14,
     "failed_queries": [],
-    "new_candidates": 147,
+    "new_candidates": 149,
     "published_items": 80
   }
 }
